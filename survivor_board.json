@@ -193,19 +193,31 @@
       "source": "human:shark",
       "record": {
         "wins": 65,
-        "losses": 57,
+        "losses": 58,
         "pushes": 1,
         "current": 0,
         "longest": 5,
         "alive": false,
-        "pl_units": -14.95,
-        "pl_priced": 118,
-        "pl_settled": 123,
-        "pl_flat_units": -11.77,
+        "pl_units": -17.95,
+        "pl_priced": 119,
+        "pl_settled": 124,
+        "pl_flat_units": -12.77,
         "next_wager_from_base": null,
-        "ramp_units": 2.0,
-        "loss_run": 2,
+        "ramp_units": 3.0,
+        "loss_run": 3,
         "recent": [
+          {
+            "report_date": "2026-11-29",
+            "pick": "Portland Trail Blazers -10.5",
+            "sport": "NBA",
+            "odds": -105,
+            "breakeven": 0.512,
+            "outcome": "L",
+            "units": 1.0,
+            "risk_units": 3.0,
+            "pl_units": -3.0,
+            "flat_pl_units": -1.0
+          },
           {
             "report_date": "2026-11-28",
             "pick": "UCLA Bruins +4.5",
@@ -313,18 +325,6 @@
             "risk_units": 5.0,
             "pl_units": -5.0,
             "flat_pl_units": -1.0
-          },
-          {
-            "report_date": "2026-11-19",
-            "pick": "Over 44 44.0",
-            "sport": "NFL",
-            "odds": -112,
-            "breakeven": 0.528,
-            "outcome": "L",
-            "units": 1.0,
-            "risk_units": 4.0,
-            "pl_units": -4.0,
-            "flat_pl_units": -1.0
           }
         ],
         "l10": {
@@ -333,12 +333,12 @@
           "losses": 7,
           "pushes": 0,
           "priced": 10,
-          "units": -12.89,
+          "units": -11.89,
           "flat_units": -4.58,
-          "needs": 0.556,
+          "needs": 0.554,
           "won_rate": 0.3,
-          "expected_wins": 5.56,
-          "vs_price": -2.56
+          "expected_wins": 5.54,
+          "vs_price": -2.54
         },
         "banked": "Contender",
         "next_milestone": {
@@ -351,7 +351,7 @@
       },
       "note": "run ended \u2014 back to zero, and everyone starts there",
       "milestone_text": "Contender banked",
-      "l10_text": "L10 3-7 \u00b7 -12.89u (flat -4.58u) \u00b7 needed 56% won 30% \u00b7 -2.6 wins vs price \u00b7 12 days missed",
+      "l10_text": "L10 3-7 \u00b7 -11.89u (flat -4.58u) \u00b7 needed 55% won 30% \u00b7 -2.5 wins vs price \u00b7 12 days missed",
       "pick": {
         "pick": "Portland Trail Blazers -10.5",
         "game": "New Orleans Pelicans @ Portland Trail Blazers",
@@ -363,12 +363,12 @@
         "line_pending": false,
         "units": 1,
         "base_units": 1.0,
-        "ramp_units": 2.0,
-        "risk_units": 3.0,
-        "potential_profit_units": 2.8571,
-        "potential_return_units": 5.8571,
+        "ramp_units": 3.0,
+        "risk_units": 4.0,
+        "potential_profit_units": 3.8095,
+        "potential_return_units": 7.8095,
         "start_utc": "2026-11-29T23:00:00+00:00",
-        "result": null
+        "result": "L"
       }
     }
   ]
