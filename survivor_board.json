@@ -1,8 +1,8 @@
 {
-  "day": "2026-11-30",
-  "deadline_utc": "2026-11-30T23:15:00+00:00",
+  "day": "2026-12-01",
+  "deadline_utc": "2026-12-01T22:30:00+00:00",
   "deadline_reason": "120 minutes before the earliest Streak game",
-  "earliest_start_utc": "2026-12-01T01:15:00+00:00",
+  "earliest_start_utc": "2026-12-02T00:30:00+00:00",
   "submitted_count": 1,
   "entries": [
     {
@@ -169,7 +169,24 @@
       "note": "run ended \u2014 back to zero, and everyone starts there",
       "milestone_text": "Elite banked",
       "l10_text": "L10 3-7 \u00b7 -10.23u (flat -4.31u) \u00b7 needed 54% won 30% \u00b7 -2.4 wins vs price \u00b7 17 days missed",
-      "pick": null
+      "pick": {
+        "pick": "Miami Heat -3.5",
+        "game": "Atlanta Hawks @ Miami Heat",
+        "sport": "NBA",
+        "odds": -114,
+        "line": -3.5,
+        "detail_text": "1u \u00b7 needs 53.3%",
+        "breakeven": 0.5327,
+        "line_pending": false,
+        "units": 1,
+        "base_units": 1.0,
+        "ramp_units": 1.0,
+        "risk_units": 2.0,
+        "potential_profit_units": 1.7544,
+        "potential_return_units": 3.7544,
+        "start_utc": "2026-12-02T00:30:00+00:00",
+        "result": null
+      }
     },
     {
       "name": "Shark",
@@ -335,24 +352,7 @@
       "note": "run ended \u2014 back to zero, and everyone starts there",
       "milestone_text": "Contender banked",
       "l10_text": "L10 3-7 \u00b7 -10.89u (flat -4.58u) \u00b7 needed 57% won 30% \u00b7 -2.7 wins vs price \u00b7 12 days missed",
-      "pick": {
-        "pick": "Tampa Bay Buccaneers ML",
-        "game": "Carolina Panthers @ Tampa Bay Buccaneers",
-        "sport": "NFL",
-        "odds": -190,
-        "line": null,
-        "detail_text": "1u \u00b7 needs 65.5%",
-        "breakeven": 0.6552,
-        "line_pending": false,
-        "units": 1,
-        "base_units": 1.0,
-        "ramp_units": 4.0,
-        "risk_units": 5.0,
-        "potential_profit_units": 2.6316,
-        "potential_return_units": 7.6316,
-        "start_utc": "2026-12-01T01:15:00+00:00",
-        "result": "L"
-      }
+      "pick": null
     }
   ]
 }
