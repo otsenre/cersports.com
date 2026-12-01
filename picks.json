@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-01",
+    "source_sport": "NBA",
+    "game": "New York Knicks @ Chicago Bulls",
+    "pick": "New York Knicks -8.5",
+    "pick_display": "New York Knicks -8.5",
+    "bet_type": "ATS",
+    "line": -8.5,
+    "price": -105.0,
+    "handicap": null,
+    "ccr": 5.67,
+    "ccr_avg": 5.666666666666667,
+    "tier": "",
+    "edge": 0,
+    "units": 1.0,
+    "result": null,
+    "profit_units": null,
+    "odds_origin": "free_pick_receipt",
+    "hash_id": "0c87bd75f1559d673969d512efe798c52463b15e0a9df8afed16347853072c26"
+  },
+  {
     "date": "2026-11-30",
     "source_sport": "NHL",
     "game": "Carolina Hurricanes @ New York Rangers",
