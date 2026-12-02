@@ -1,9 +1,9 @@
 {
   "day": "2026-12-02",
-  "deadline_utc": "2026-12-02T23:00:00+00:00",
+  "deadline_utc": "2026-12-02T22:30:00+00:00",
   "deadline_reason": "120 minutes before the earliest Streak game",
-  "earliest_start_utc": "2026-12-03T01:00:00+00:00",
-  "submitted_count": 1,
+  "earliest_start_utc": "2026-12-03T00:30:00+00:00",
+  "submitted_count": 2,
   "entries": [
     {
       "name": "Reaper",
@@ -352,7 +352,24 @@
       "note": "run ended \u2014 back to zero, and everyone starts there",
       "milestone_text": "Contender banked",
       "l10_text": "L10 3-7 \u00b7 -9.89u (flat -4.58u) \u00b7 needed 56% won 30% \u00b7 -2.6 wins vs price \u00b7 12 days missed",
-      "pick": null
+      "pick": {
+        "pick": "Boston Celtics -7.5 (1H)",
+        "game": "Charlotte Hornets @ Boston Celtics",
+        "sport": "NBA",
+        "odds": -105,
+        "line": -7.5,
+        "detail_text": "1u \u00b7 needs 51.2%",
+        "breakeven": 0.5122,
+        "line_pending": false,
+        "units": 1,
+        "base_units": 1.0,
+        "ramp_units": 5.0,
+        "risk_units": 6.0,
+        "potential_profit_units": 5.7143,
+        "potential_return_units": 11.7143,
+        "start_utc": "2026-12-03T00:30:00+00:00",
+        "result": null
+      }
     }
   ]
 }
