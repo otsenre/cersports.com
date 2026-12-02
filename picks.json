@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-02",
+    "source_sport": "NHL",
+    "game": "Tampa Bay Lightning @ Montreal Canadiens",
+    "pick": "Tampa Bay Lightning ML",
+    "pick_display": "Tampa Bay Lightning ML",
+    "bet_type": "ML",
+    "line": null,
+    "price": 115.0,
+    "handicap": null,
+    "ccr": 6.5,
+    "ccr_avg": 6.5,
+    "tier": "",
+    "edge": 0,
+    "units": 0.75,
+    "result": null,
+    "profit_units": null,
+    "odds_origin": "free_pick_receipt",
+    "hash_id": "34259ccce91dcd42223b426a0caf539986349c9bd40487215a7b927ee570c12e"
+  },
+  {
     "date": "2026-12-01",
     "source_sport": "NBA",
     "game": "New York Knicks @ Chicago Bulls",
