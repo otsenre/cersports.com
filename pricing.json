@@ -1,11 +1,11 @@
 {
   "fee_share": 0.03,
   "card": {
-    "units_per_day": 5.581,
-    "picks_per_day": 5.11,
+    "units_per_day": 5.564,
+    "picks_per_day": 5.1,
     "mean_units": 1.09,
     "lookback_days": 90,
-    "through": "2026-12-02"
+    "through": "2026-12-03"
   },
   "tiers": [
     {
@@ -13,15 +13,15 @@
       "name": "48-Hour Pass",
       "price_usd": 100,
       "window_days": 2,
-      "units_served": 11.2,
-      "built_for_unit_usd": 300
+      "units_served": 11.1,
+      "built_for_unit_usd": 325
     },
     {
       "code": "week",
       "name": "Week Pass",
       "price_usd": 300,
       "window_days": 7,
-      "units_served": 39.1,
+      "units_served": 38.9,
       "built_for_unit_usd": 275
     },
     {
@@ -29,7 +29,7 @@
       "name": "Monthly",
       "price_usd": 700,
       "window_days": 30,
-      "units_served": 167.4,
+      "units_served": 166.9,
       "built_for_unit_usd": 150
     },
     {
@@ -37,7 +37,7 @@
       "name": "The Seat",
       "price_usd": 5000,
       "window_days": 365,
-      "units_served": 2037.1,
+      "units_served": 2030.9,
       "built_for_unit_usd": 100
     }
   ],
@@ -51,5 +51,5 @@
       "weeks_measured": 13
     }
   },
-  "generated_at": "2026-12-03T14:15:04+00:00"
+  "generated_at": "2026-12-04T14:15:05+00:00"
 }
