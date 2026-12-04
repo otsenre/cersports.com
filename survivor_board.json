@@ -1,8 +1,8 @@
 {
-  "day": "2026-12-03",
-  "deadline_utc": "2026-12-03T23:15:00+00:00",
+  "day": "2026-12-04",
+  "deadline_utc": "2026-12-05T01:00:00+00:00",
   "deadline_reason": "120 minutes before the earliest Streak game",
-  "earliest_start_utc": "2026-12-04T01:15:00+00:00",
+  "earliest_start_utc": "2026-12-05T03:00:00+00:00",
   "submitted_count": 1,
   "entries": [
     {
@@ -170,22 +170,22 @@
       "milestone_text": "Elite banked",
       "l10_text": "L10 3-7 \u00b7 -13.90u (flat -4.31u) \u00b7 needed 54% won 30% \u00b7 -2.4 wins vs price \u00b7 17 days missed",
       "pick": {
-        "pick": "Los Angeles Rams +1",
-        "game": "Kansas City Chiefs @ Los Angeles Rams",
-        "sport": "NFL",
-        "odds": -107,
-        "line": 1.0,
-        "detail_text": "1u \u00b7 needs 51.7%",
-        "breakeven": 0.5169,
+        "pick": "Over 6.5",
+        "game": "Seattle Kraken @ Anaheim Ducks",
+        "sport": "NHL",
+        "odds": -129,
+        "line": 6.5,
+        "detail_text": "1u \u00b7 needs 56.3%",
+        "breakeven": 0.5633,
         "line_pending": false,
         "units": 1,
         "base_units": 1.0,
         "ramp_units": 1.0,
         "risk_units": 2.0,
-        "potential_profit_units": 1.8692,
-        "potential_return_units": 3.8692,
-        "start_utc": "2026-12-04T01:15:00+00:00",
-        "result": "L"
+        "potential_profit_units": 1.5504,
+        "potential_return_units": 3.5504,
+        "start_utc": "2026-12-05T03:00:00+00:00",
+        "result": null
       }
     },
     {
@@ -346,12 +346,12 @@
           "label": "Survived",
           "to_go": 3
         },
-        "missed_days": 12,
+        "missed_days": 13,
         "journal": {}
       },
       "note": "run ended \u2014 back to zero, and everyone starts there",
       "milestone_text": "Contender banked",
-      "l10_text": "L10 2-8 \u00b7 -19.28u (flat -6.14u) \u00b7 needed 54% won 20% \u00b7 -3.4 wins vs price \u00b7 12 days missed",
+      "l10_text": "L10 2-8 \u00b7 -19.28u (flat -6.14u) \u00b7 needed 54% won 20% \u00b7 -3.4 wins vs price \u00b7 13 days missed",
       "pick": null
     }
   ]
