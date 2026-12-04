@@ -10,19 +10,31 @@
       "source": "human:reaper",
       "record": {
         "wins": 61,
-        "losses": 61,
+        "losses": 62,
         "pushes": 1,
-        "current": 2,
+        "current": 0,
         "longest": 7,
-        "alive": true,
-        "pl_units": -18.77,
-        "pl_priced": 123,
-        "pl_settled": 123,
-        "pl_flat_units": -6.69,
+        "alive": false,
+        "pl_units": -19.77,
+        "pl_priced": 124,
+        "pl_settled": 124,
+        "pl_flat_units": -7.69,
         "next_wager_from_base": null,
-        "ramp_units": 0.0,
-        "loss_run": 0,
+        "ramp_units": 1.0,
+        "loss_run": 1,
         "recent": [
+          {
+            "report_date": "2026-12-03",
+            "pick": "Los Angeles Rams +1",
+            "sport": "NFL",
+            "odds": -107,
+            "breakeven": 0.517,
+            "outcome": "L",
+            "units": 1.0,
+            "risk_units": 1.0,
+            "pl_units": -1.0,
+            "flat_pl_units": -1.0
+          },
           {
             "report_date": "2026-12-02",
             "pick": "Over 228.5",
@@ -130,18 +142,6 @@
             "risk_units": 2.0,
             "pl_units": -2.0,
             "flat_pl_units": -1.0
-          },
-          {
-            "report_date": "2026-11-21",
-            "pick": "Over 218.5",
-            "sport": "NBA",
-            "odds": -110,
-            "breakeven": 0.524,
-            "outcome": "L",
-            "units": 1.0,
-            "risk_units": 1.0,
-            "pl_units": -1.0,
-            "flat_pl_units": -1.0
           }
         ],
         "l10": {
@@ -152,22 +152,22 @@
           "priced": 10,
           "units": -13.9,
           "flat_units": -4.31,
-          "needs": 0.536,
+          "needs": 0.535,
           "won_rate": 0.3,
-          "expected_wins": 5.36,
-          "vs_price": -2.36
+          "expected_wins": 5.35,
+          "vs_price": -2.35
         },
         "banked": "Elite",
         "next_milestone": {
           "at": 3,
           "label": "Survived",
-          "to_go": 1
+          "to_go": 3
         },
         "missed_days": 17,
         "journal": {}
       },
-      "note": "2 up, building again",
-      "milestone_text": "Elite banked \u00b7 6 to a new best",
+      "note": "run ended \u2014 back to zero, and everyone starts there",
+      "milestone_text": "Elite banked",
       "l10_text": "L10 3-7 \u00b7 -13.90u (flat -4.31u) \u00b7 needed 54% won 30% \u00b7 -2.4 wins vs price \u00b7 17 days missed",
       "pick": {
         "pick": "Los Angeles Rams +1",
@@ -180,12 +180,12 @@
         "line_pending": false,
         "units": 1,
         "base_units": 1.0,
-        "ramp_units": 0.0,
-        "risk_units": 1.0,
-        "potential_profit_units": 0.9346,
-        "potential_return_units": 1.9346,
+        "ramp_units": 1.0,
+        "risk_units": 2.0,
+        "potential_profit_units": 1.8692,
+        "potential_return_units": 3.8692,
         "start_utc": "2026-12-04T01:15:00+00:00",
-        "result": null
+        "result": "L"
       }
     },
     {
