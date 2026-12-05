@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:27:44.389883+00:00",
+  "generated_at": "2026-12-05T16:38:25.564470+00:00",
   "run_date": "2026-12-05",
   "as_of": "2026-12-04",
   "anchor": "2026-03-20",
@@ -13,8 +13,8 @@
   "fire": {
     "as_of": "2026-12-05",
     "this_run": {
-      "fire_utc": null,
-      "fire_pt": null
+      "fire_utc": "2026-12-05T08:28:47-08:00",
+      "fire_pt": "2026-12-05 08:28 PST"
     },
     "prior_run": {
       "date": "2026-12-04",
@@ -184,24 +184,24 @@
       "current_rule_since": "2026-08-29",
       "current_rule_locked_until": "2026-11-26",
       "clv": {
-        "n": 190,
+        "n": 191,
         "beat": 100,
         "tie": 44,
-        "beat_rate": 0.5263,
-        "beat_rate_ex_ties": 0.6849,
-        "tie_rate": 0.2316,
-        "avg_clv": 0.005,
+        "beat_rate": 0.5236,
+        "beat_rate_ex_ties": 0.6803,
+        "tie_rate": 0.2304,
+        "avg_clv": 0.0049,
         "since": null,
         "true_closes_from": "2026-06-17",
         "by_market": {
           "ATS": {
-            "n": 106,
+            "n": 107,
             "beat": 52,
             "tie": 27,
-            "tie_rate": 0.2547,
-            "beat_rate": 0.4906,
-            "beat_rate_ex_ties": 0.6582,
-            "avg_clv": 0.0002
+            "tie_rate": 0.2523,
+            "beat_rate": 0.486,
+            "beat_rate_ex_ties": 0.65,
+            "avg_clv": 0.0001
           },
           "ML": {
             "n": 67,
@@ -224,19 +224,19 @@
         },
         "rolling": {
           "n": 30,
-          "beat": 16,
+          "beat": 15,
           "tie": 7,
           "tie_rate": 0.2333,
-          "beat_rate": 0.5333,
-          "beat_rate_ex_ties": 0.6957,
-          "avg_clv": 0.0191,
+          "beat_rate": 0.5,
+          "beat_rate_ex_ties": 0.6522,
+          "avg_clv": 0.0183,
           "meets_threshold": true,
-          "meets_threshold_naive": true
+          "meets_threshold_naive": false
         },
         "window": 30,
         "first": "2026-06-17",
-        "last": "2026-12-03",
-        "generated_utc": "2026-12-04T16:14:58+00:00"
+        "last": "2026-12-04",
+        "generated_utc": "2026-12-05T16:31:29+00:00"
       }
     },
     "paid": {
@@ -2838,12 +2838,12 @@
         "pushes": 0,
         "voided": 4,
         "settled": 34,
-        "pending": 0,
+        "pending": 1,
         "net_units": -0.09,
         "roi_pct": -0.26,
         "roi_lcb95": -22.61,
         "start": "2026-04-14",
-        "end": "2026-12-04",
+        "end": "2026-12-05",
         "small_sample": false,
         "picker": "The Counter",
         "ranked": true,
@@ -4748,12 +4748,12 @@
         "pushes": 0,
         "voided": 5,
         "settled": 77,
-        "pending": 0,
+        "pending": 2,
         "net_units": 6.03,
         "roi_pct": 7.47,
         "roi_lcb95": -8.71,
         "start": "2026-04-14",
-        "end": "2026-12-04",
+        "end": "2026-12-05",
         "small_sample": false,
         "picker": "The Counter",
         "ranked": true,
@@ -4819,12 +4819,12 @@
             "pushes": 0,
             "voided": 0,
             "settled": 20,
-            "pending": 0,
+            "pending": 1,
             "net_units": 4.65,
             "roi_pct": 23.24,
             "roi_lcb95": -12.0,
             "start": "2026-04-14",
-            "end": "2026-12-04",
+            "end": "2026-12-05",
             "small_sample": true,
             "lane": "NHL",
             "ranked": false,
@@ -4836,12 +4836,12 @@
                 "pushes": 0,
                 "voided": 0,
                 "settled": 8,
-                "pending": 0,
+                "pending": 1,
                 "net_units": 4.86,
                 "roi_pct": 55.59,
                 "roi_lcb95": 45.6,
                 "start": "2026-04-14",
-                "end": "2026-12-03",
+                "end": "2026-12-05",
                 "small_sample": true,
                 "market": "ML",
                 "ranked": false
@@ -5217,12 +5217,12 @@
             "pushes": 0,
             "voided": 2,
             "settled": 1,
-            "pending": 0,
+            "pending": 1,
             "net_units": 0.17,
             "roi_pct": 33.9,
             "roi_lcb95": null,
             "start": "2026-06-01",
-            "end": "2026-11-21",
+            "end": "2026-12-05",
             "small_sample": true,
             "lane": "MMA",
             "ranked": false,
@@ -5234,12 +5234,12 @@
                 "pushes": 0,
                 "voided": 2,
                 "settled": 1,
-                "pending": 0,
+                "pending": 1,
                 "net_units": 0.17,
                 "roi_pct": 33.9,
                 "roi_lcb95": null,
                 "start": "2026-06-01",
-                "end": "2026-11-21",
+                "end": "2026-12-05",
                 "small_sample": true,
                 "market": "ML",
                 "ranked": false
@@ -5295,12 +5295,12 @@
         "pushes": 2,
         "voided": 1,
         "settled": 148,
-        "pending": 0,
+        "pending": 2,
         "net_units": -2.37,
         "roi_pct": -1.53,
         "roi_lcb95": -14.19,
         "start": "2026-03-21",
-        "end": "2026-12-04",
+        "end": "2026-12-05",
         "small_sample": false,
         "picker": "The Rounder",
         "ranked": true,
@@ -5599,12 +5599,12 @@
             "pushes": 0,
             "voided": 0,
             "settled": 29,
-            "pending": 0,
+            "pending": 2,
             "net_units": -3.57,
             "roi_pct": -11.34,
             "roi_lcb95": -36.84,
             "start": "2026-10-03",
-            "end": "2026-12-04",
+            "end": "2026-12-05",
             "small_sample": true,
             "lane": "NHL",
             "ranked": false,
@@ -5616,12 +5616,12 @@
                 "pushes": 0,
                 "voided": 0,
                 "settled": 25,
-                "pending": 0,
+                "pending": 2,
                 "net_units": -1.62,
                 "roi_pct": -6.17,
                 "roi_lcb95": -32.4,
                 "start": "2026-10-03",
-                "end": "2026-12-04",
+                "end": "2026-12-05",
                 "small_sample": true,
                 "market": "ML",
                 "ranked": false
@@ -8906,20 +8906,29 @@
       "NHL"
     ]
   },
-  "pickers_contributing": 18,
+  "pickers_contributing": 19,
   "morning_state": {
-    "free_pick_site_published_at_utc": null,
-    "free_pick_release_state": "staged",
+    "free_pick_site_published_at_utc": "2026-12-05T08:28:47-08:00",
+    "free_pick_release_state": "released",
     "free_pick_release_at_utc": null,
     "free_pick_published_at_utc": null
   },
   "paid_card_delivery": {
-    "state": "pending"
+    "state": "live",
+    "delivered_at_pt": "8:32 AM PT",
+    "first_leg_time": "10:00 AM PT",
+    "first_leg_utc": "2026-12-05T18:00:00+00:00",
+    "leg_times_utc": [
+      "2026-12-05T18:00:00+00:00",
+      "2026-12-05T18:00:00+00:00",
+      "2026-12-06T00:00:00+00:00",
+      "2026-12-06T01:00:00+00:00"
+    ]
   },
   "recap": {
     "recap_date": "2026-12-04",
     "run_date": "2026-12-05",
-    "generated_at_utc": "2026-12-05T16:28:44+00:00",
+    "generated_at_utc": "2026-12-05T16:39:53+00:00",
     "final": true,
     "card": {
       "n": 5,
@@ -9291,11 +9300,12 @@
   "status": {
     "contract": 1,
     "date": "2026-12-05",
-    "stage": "paid_card_released",
-    "line": "Today\u2019s Paid Card is live. \u00b7 \u26c8 Weather on 4 games",
+    "stage": "card_shipped",
+    "line": "Paid card shipped 8:32 AM PT \u00b7 4 picks, MMA + NHL \u00b7 first leg fires 10:00 AM PT",
     "parts": [
-      "Today\u2019s Paid Card is live.",
-      "\u26c8 Weather on 4 games"
+      "Paid card shipped 8:32 AM PT",
+      "4 picks, MMA + NHL",
+      "first leg fires 10:00 AM PT"
     ],
     "expected_by": {
       "label": "9:15 AM PT",
@@ -9306,11 +9316,11 @@
       "latest": "1:01 PM",
       "basis": "p90 of 120 measured fires"
     },
-    "free_pick_live": false,
-    "card_live": false,
+    "free_pick_live": true,
+    "card_live": true,
     "paid_card_session_id": "paid_card_session:PAID_CARD_SESSION_V1:2026-12-05",
     "paid_card_session_state": "RELEASED",
-    "first_leg_time": null,
-    "updated_pt": "8:28 AM PT"
+    "first_leg_time": "10:00 AM PT",
+    "updated_pt": "8:39 AM PT"
   }
 }
