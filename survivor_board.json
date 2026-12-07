@@ -3,7 +3,7 @@
   "deadline_utc": "2026-12-08T00:10:47+00:00",
   "deadline_reason": "earliest game is soon, so the window was floored at 30 minutes from the first pick",
   "earliest_start_utc": "2026-12-08T01:15:00+00:00",
-  "submitted_count": 1,
+  "submitted_count": 2,
   "entries": [
     {
       "name": "Reaper",
@@ -169,7 +169,24 @@
       "note": "1 up, building again",
       "milestone_text": "Elite banked \u00b7 7 to a new best",
       "l10_text": "L10 4-6 \u00b7 -10.35u (flat -2.53u) \u00b7 needed 54% won 40% \u00b7 -1.4 wins vs price \u00b7 19 days missed",
-      "pick": null
+      "pick": {
+        "pick": "Seattle Seahawks -6",
+        "game": "Dallas Cowboys @ Seattle Seahawks",
+        "sport": "NFL",
+        "odds": -110,
+        "line": -6.0,
+        "detail_text": "1u \u00b7 needs 52.4%",
+        "breakeven": 0.5238,
+        "line_pending": false,
+        "units": 1,
+        "base_units": 1.0,
+        "ramp_units": 0.0,
+        "risk_units": 1.0,
+        "potential_profit_units": 0.9091,
+        "potential_return_units": 1.9091,
+        "start_utc": "2026-12-08T01:15:00+00:00",
+        "result": null
+      }
     },
     {
       "name": "Shark",
