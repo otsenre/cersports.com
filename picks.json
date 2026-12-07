@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-07",
+    "source_sport": "NHL",
+    "game": "Colorado Avalanche @ New York Islanders",
+    "pick": "Colorado Avalanche -1.5",
+    "pick_display": "Colorado Avalanche -1.5",
+    "bet_type": "ATS",
+    "line": -1.5,
+    "price": 165.0,
+    "handicap": null,
+    "ccr": 7.0,
+    "ccr_avg": 7.0,
+    "tier": "",
+    "edge": 0,
+    "units": 1.0,
+    "result": null,
+    "profit_units": null,
+    "odds_origin": "free_pick_receipt",
+    "hash_id": "f07e091d9890ba2b8a620a7896296a699cd6a2b9edbe80104f56201dee9123ca"
+  },
+  {
     "date": "2026-12-06",
     "source_sport": "MLS",
     "game": "St. Louis CITY SC @ FC Dallas",
