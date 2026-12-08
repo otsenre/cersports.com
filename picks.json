@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-08",
+    "source_sport": "NBA",
+    "game": "Boston Celtics @ Atlanta Hawks",
+    "pick": "Atlanta Hawks +5.5",
+    "pick_display": "Atlanta Hawks +5.5",
+    "bet_type": "ATS",
+    "line": 5.5,
+    "price": -115.0,
+    "handicap": null,
+    "ccr": 5.0,
+    "ccr_avg": 5.0,
+    "tier": "",
+    "edge": 0,
+    "units": 0.75,
+    "result": null,
+    "profit_units": null,
+    "odds_origin": "free_pick_receipt",
+    "hash_id": "04c8cd3774712f085949923f5b9abbb3b274cba14024fc00f25236102c93b74e"
+  },
+  {
     "date": "2026-12-07",
     "source_sport": "NHL",
     "game": "Colorado Avalanche @ New York Islanders",
