@@ -1,8 +1,8 @@
 {
-  "day": "2026-12-08",
-  "deadline_utc": "2026-12-08T22:00:00+00:00",
+  "day": "2026-12-09",
+  "deadline_utc": "2026-12-09T21:30:00+00:00",
   "deadline_reason": "120 minutes before the earliest Streak game",
-  "earliest_start_utc": "2026-12-09T00:00:00+00:00",
+  "earliest_start_utc": "2026-12-09T23:30:00+00:00",
   "submitted_count": 1,
   "entries": [
     {
@@ -336,11 +336,11 @@
       "milestone_text": "Elite banked",
       "l10_text": "L10 5-5 \u00b7 -3.44u (flat -0.62u) \u00b7 needed 54% won 50% \u00b7 -0.4 wins vs price \u00b7 19 days missed",
       "pick": {
-        "pick": "Over 217.5",
-        "game": "San Antonio Spurs @ Memphis Grizzlies",
-        "sport": "NBA",
+        "pick": "Michigan Wolverines -5.5",
+        "game": "Michigan Wolverines @ Rutgers Scarlet Knights",
+        "sport": "NCAAB",
         "odds": -109,
-        "line": 217.5,
+        "line": -5.5,
         "detail_text": "1u \u00b7 needs 52.2%",
         "breakeven": 0.5215,
         "line_pending": false,
@@ -350,8 +350,8 @@
         "risk_units": 2.0,
         "potential_profit_units": 1.8349,
         "potential_return_units": 3.8349,
-        "start_utc": "2026-12-09T02:30:00+00:00",
-        "result": "L"
+        "start_utc": "2026-12-09T23:30:00+00:00",
+        "result": null
       }
     }
   ]
