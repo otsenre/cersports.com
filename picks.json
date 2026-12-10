@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-10",
+    "source_sport": "NBA",
+    "game": "Oklahoma City Thunder @ Phoenix Suns",
+    "pick": "Oklahoma City Thunder -3.5",
+    "pick_display": "Oklahoma City Thunder -3.5",
+    "bet_type": "ATS",
+    "line": -3.5,
+    "price": -105.0,
+    "handicap": null,
+    "ccr": 5.5,
+    "ccr_avg": 5.5,
+    "tier": "",
+    "edge": 0,
+    "units": 0.75,
+    "result": null,
+    "profit_units": null,
+    "odds_origin": "free_pick_receipt",
+    "hash_id": "63afed08491d2dd743b0bdbd508853b90dbd8db5765d3d6e124e83b1eb70e16b"
+  },
+  {
     "date": "2026-12-09",
     "source_sport": "NHL",
     "game": "Detroit Red Wings @ New Jersey Devils",
