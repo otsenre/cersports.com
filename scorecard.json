@@ -1,6 +1,6 @@
 {
   "contract": 2,
-  "generated_utc": "2026-12-10T16:35:23+00:00",
+  "generated_utc": "2026-12-10T16:38:35+00:00",
   "products": {
     "free": {
       "todays_pick": {
@@ -45,12 +45,12 @@
           "vs_all_time": "below",
           "bankroll_return_pct": -2.42,
           "bankroll_units": 100.0,
-          "spx_return_pct": -2.2,
-          "dji_return_pct": -2.17,
-          "ndx_return_pct": -1.84,
-          "vs_spx": -0.22,
-          "vs_dji": -0.25,
-          "vs_ndx": -0.58,
+          "spx_return_pct": -2.4,
+          "dji_return_pct": -2.36,
+          "ndx_return_pct": -2.04,
+          "vs_spx": -0.02,
+          "vs_dji": -0.06,
+          "vs_ndx": -0.38,
           "text": "FREE PICK L10: 4-6 \u00b7 ROI: -29.3%"
         },
         {
@@ -69,12 +69,12 @@
           "vs_all_time": "below",
           "bankroll_return_pct": -2.39,
           "bankroll_units": 100.0,
-          "spx_return_pct": -5.62,
-          "dji_return_pct": -5.11,
-          "ndx_return_pct": -5.77,
-          "vs_spx": 3.23,
-          "vs_dji": 2.72,
-          "vs_ndx": 3.38,
+          "spx_return_pct": -5.81,
+          "dji_return_pct": -5.29,
+          "ndx_return_pct": -5.97,
+          "vs_spx": 3.42,
+          "vs_dji": 2.9,
+          "vs_ndx": 3.58,
           "text": "FREE PICK L25: 13-12 \u00b7 ROI: -11.3%"
         },
         {
@@ -93,12 +93,12 @@
           "vs_all_time": "below",
           "bankroll_return_pct": -5.0,
           "bankroll_units": 100.0,
-          "spx_return_pct": -7.47,
-          "dji_return_pct": -5.37,
-          "ndx_return_pct": -10.37,
-          "vs_spx": 2.47,
-          "vs_dji": 0.37,
-          "vs_ndx": 5.37,
+          "spx_return_pct": -7.66,
+          "dji_return_pct": -5.56,
+          "ndx_return_pct": -10.55,
+          "vs_spx": 2.66,
+          "vs_dji": 0.56,
+          "vs_ndx": 5.55,
           "text": "FREE PICK L50: 24-26 \u00b7 ROI: -9.5%"
         },
         {
@@ -117,12 +117,12 @@
           "vs_all_time": null,
           "bankroll_return_pct": -20.65,
           "bankroll_units": 100.0,
-          "spx_return_pct": 9.69,
-          "dji_return_pct": 8.99,
-          "ndx_return_pct": 9.41,
-          "vs_spx": -30.34,
-          "vs_dji": -29.64,
-          "vs_ndx": -30.06,
+          "spx_return_pct": 9.46,
+          "dji_return_pct": 8.78,
+          "ndx_return_pct": 9.19,
+          "vs_spx": -30.11,
+          "vs_dji": -29.43,
+          "vs_ndx": -29.84,
           "text": "FREE PICK ALL-TIME: 519-438-2P \u00b7 ROI: -1.9%"
         }
       ],
