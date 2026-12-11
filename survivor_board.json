@@ -1,9 +1,9 @@
 {
-  "day": "2026-12-10",
-  "deadline_utc": "2026-12-10T22:00:00+00:00",
+  "day": "2026-12-11",
+  "deadline_utc": "2026-12-11T23:00:00+00:00",
   "deadline_reason": "120 minutes before the earliest Streak game",
-  "earliest_start_utc": "2026-12-11T00:00:00+00:00",
-  "submitted_count": 2,
+  "earliest_start_utc": "2026-12-12T01:00:00+00:00",
+  "submitted_count": 1,
   "entries": [
     {
       "name": "Shark",
@@ -169,24 +169,7 @@
       "note": "3 straight, best is 5",
       "milestone_text": "Contender banked \u00b7 3 to a new best",
       "l10_text": "L10 5-5 \u00b7 -12.81u (flat -2.83u) \u00b7 needed 64% won 50% \u00b7 -1.4 wins vs price \u00b7 13 days missed",
-      "pick": {
-        "pick": "Houston Rockets -1.5 (1H)",
-        "game": "Houston Rockets @ LA Clippers",
-        "sport": "NBA",
-        "odds": -109,
-        "line": -1.5,
-        "detail_text": "1u \u00b7 needs 52.2%",
-        "breakeven": 0.5215,
-        "line_pending": false,
-        "units": 1,
-        "base_units": 1.0,
-        "ramp_units": 0.0,
-        "risk_units": 1.0,
-        "potential_profit_units": 0.9174,
-        "potential_return_units": 1.9174,
-        "start_utc": "2026-12-11T03:30:00+00:00",
-        "result": "W"
-      }
+      "pick": null
     },
     {
       "name": "Reaper",
@@ -353,22 +336,22 @@
       "milestone_text": "Elite banked",
       "l10_text": "L10 5-5 \u00b7 +2.56u (flat -0.62u) \u00b7 needed 51% won 50% \u00b7 -0.1 wins vs price \u00b7 19 days missed",
       "pick": {
-        "pick": "Montreal Canadiens -1.5",
-        "game": "Anaheim Ducks @ Montreal Canadiens",
-        "sport": "NHL",
-        "odds": 148,
-        "line": -1.5,
-        "detail_text": "1u \u00b7 needs 40.3%",
-        "breakeven": 0.4032,
+        "pick": "Boston Celtics ML",
+        "game": "San Antonio Spurs @ Boston Celtics",
+        "sport": "NBA",
+        "odds": 110,
+        "line": null,
+        "detail_text": "1u \u00b7 needs 47.6%",
+        "breakeven": 0.4762,
         "line_pending": false,
         "units": 1,
         "base_units": 1.0,
         "ramp_units": 3.0,
         "risk_units": 4.0,
-        "potential_profit_units": 5.92,
-        "potential_return_units": 9.92,
-        "start_utc": "2026-12-11T00:00:00+00:00",
-        "result": "L"
+        "potential_profit_units": 4.4,
+        "potential_return_units": 8.4,
+        "start_utc": "2026-12-12T01:00:00+00:00",
+        "result": null
       }
     }
   ]
