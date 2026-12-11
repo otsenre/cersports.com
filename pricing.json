@@ -1,11 +1,11 @@
 {
   "fee_share": 0.03,
   "card": {
-    "units_per_day": 5.506,
+    "units_per_day": 5.494,
     "picks_per_day": 5.1,
     "mean_units": 1.08,
     "lookback_days": 90,
-    "through": "2026-12-09"
+    "through": "2026-12-10"
   },
   "tiers": [
     {
@@ -29,7 +29,7 @@
       "name": "Monthly",
       "price_usd": 700,
       "window_days": 30,
-      "units_served": 165.2,
+      "units_served": 164.8,
       "built_for_unit_usd": 150
     },
     {
@@ -37,7 +37,7 @@
       "name": "The Seat",
       "price_usd": 5000,
       "window_days": 365,
-      "units_served": 2009.7,
+      "units_served": 2005.3,
       "built_for_unit_usd": 100
     }
   ],
@@ -51,5 +51,5 @@
       "weeks_measured": 14
     }
   },
-  "generated_at": "2026-12-10T14:15:06+00:00"
+  "generated_at": "2026-12-11T14:15:05+00:00"
 }
