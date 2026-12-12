@@ -3,7 +3,7 @@
   "deadline_utc": "2026-12-12T19:02:56+00:00",
   "deadline_reason": "earliest game is soon, so the window was floored at 30 minutes from the first pick",
   "earliest_start_utc": "2026-12-12T20:00:00+00:00",
-  "submitted_count": 1,
+  "submitted_count": 2,
   "entries": [
     {
       "name": "Shark",
@@ -169,7 +169,24 @@
       "note": "4 straight, best is 5",
       "milestone_text": "Contender banked \u00b7 2 to a new best",
       "l10_text": "L10 6-4 \u00b7 -8.57u (flat -1.59u) \u00b7 needed 66% won 60% \u00b7 -0.6 wins vs price \u00b7 13 days missed",
-      "pick": null
+      "pick": {
+        "pick": "Over 6.5",
+        "game": "Nashville Predators @ Seattle Kraken",
+        "sport": "NHL",
+        "odds": -110,
+        "line": 6.5,
+        "detail_text": "1u \u00b7 needs 52.4%",
+        "breakeven": 0.5238,
+        "line_pending": false,
+        "units": 1,
+        "base_units": 1.0,
+        "ramp_units": 0.0,
+        "risk_units": 1.0,
+        "potential_profit_units": 0.9091,
+        "potential_return_units": 1.9091,
+        "start_utc": "2026-12-13T03:00:00+00:00",
+        "result": null
+      }
     },
     {
       "name": "Reaper",
