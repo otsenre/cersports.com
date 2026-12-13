@@ -14,8 +14,8 @@
     "tier": "",
     "edge": 0,
     "units": 1.0,
-    "result": null,
-    "profit_units": null,
+    "result": "W",
+    "profit_units": 0.5051,
     "odds_origin": "free_pick_receipt",
     "hash_id": "5f7a3a5f307a3e42d8549d1515d5be10d954163f9b0b3ea7a97ae69c627195ff"
   },
@@ -34,8 +34,8 @@
     "tier": "",
     "edge": 0,
     "units": 0.75,
-    "result": null,
-    "profit_units": null,
+    "result": "L",
+    "profit_units": -0.75,
     "odds_origin": "free_pick_receipt",
     "hash_id": "df0cf121c0388464c2c2cb1997b12852bfe2af0cfa07c7c613664fb4b4c59366"
   },
