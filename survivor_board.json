@@ -3,7 +3,7 @@
   "deadline_utc": "2026-12-15T20:00:00+00:00",
   "deadline_reason": "120 minutes before the earliest Streak game",
   "earliest_start_utc": "2026-12-15T22:00:00+00:00",
-  "submitted_count": 1,
+  "submitted_count": 2,
   "entries": [
     {
       "name": "Reaper",
@@ -352,7 +352,24 @@
       "note": "run ended \u2014 back to zero, and everyone starts there",
       "milestone_text": "Contender banked",
       "l10_text": "L10 6-4 \u00b7 +0.43u (flat -0.98u) \u00b7 needed 64% won 60% \u00b7 -0.4 wins vs price \u00b7 13 days missed",
-      "pick": null
+      "pick": {
+        "pick": "Carolina Hurricanes ML",
+        "game": "Carolina Hurricanes @ Columbus Blue Jackets",
+        "sport": "NHL",
+        "odds": -265,
+        "line": null,
+        "detail_text": "1u \u00b7 needs 72.6%",
+        "breakeven": 0.726,
+        "line_pending": false,
+        "units": 1,
+        "base_units": 1.0,
+        "ramp_units": 1.0,
+        "risk_units": 2.0,
+        "potential_profit_units": 0.7547,
+        "potential_return_units": 2.7547,
+        "start_utc": "2026-12-16T00:00:00+00:00",
+        "result": null
+      }
     }
   ]
 }
