@@ -9,20 +9,32 @@
       "name": "Reaper",
       "source": "human:reaper",
       "record": {
-        "wins": 65,
+        "wins": 66,
         "losses": 67,
         "pushes": 1,
-        "current": 1,
+        "current": 2,
         "longest": 7,
         "alive": true,
-        "pl_units": -19.3,
-        "pl_priced": 133,
-        "pl_settled": 133,
-        "pl_flat_units": -9.04,
+        "pl_units": -18.97,
+        "pl_priced": 134,
+        "pl_settled": 134,
+        "pl_flat_units": -8.71,
         "next_wager_from_base": null,
         "ramp_units": 0.0,
         "loss_run": 0,
         "recent": [
+          {
+            "report_date": "2026-12-15",
+            "pick": "Siena Saints ML",
+            "sport": "NCAAB",
+            "odds": -300,
+            "breakeven": 0.75,
+            "outcome": "W",
+            "units": 1.0,
+            "risk_units": 1.0,
+            "pl_units": 0.33,
+            "flat_pl_units": 0.33
+          },
           {
             "report_date": "2026-12-14",
             "pick": "Boston Celtics -7.5",
@@ -130,45 +142,33 @@
             "risk_units": 2.0,
             "pl_units": 1.55,
             "flat_pl_units": 0.78
-          },
-          {
-            "report_date": "2026-12-03",
-            "pick": "Los Angeles Rams +1",
-            "sport": "NFL",
-            "odds": -107,
-            "breakeven": 0.517,
-            "outcome": "L",
-            "units": 1.0,
-            "risk_units": 1.0,
-            "pl_units": -1.0,
-            "flat_pl_units": -1.0
           }
         ],
         "l10": {
           "n": 10,
-          "wins": 4,
-          "losses": 6,
+          "wins": 5,
+          "losses": 5,
           "pushes": 0,
           "priced": 10,
-          "units": -0.53,
-          "flat_units": -2.34,
-          "needs": 0.513,
-          "won_rate": 0.4,
-          "expected_wins": 5.13,
-          "vs_price": -1.13
+          "units": 0.8,
+          "flat_units": -1.01,
+          "needs": 0.536,
+          "won_rate": 0.5,
+          "expected_wins": 5.36,
+          "vs_price": -0.36
         },
         "banked": "Elite",
         "next_milestone": {
           "at": 3,
           "label": "Survived",
-          "to_go": 2
+          "to_go": 1
         },
         "missed_days": 19,
         "journal": {}
       },
-      "note": "1 up, building again",
-      "milestone_text": "Elite banked \u00b7 7 to a new best",
-      "l10_text": "L10 4-6 \u00b7 -0.53u (flat -2.34u) \u00b7 needed 51% won 40% \u00b7 -1.1 wins vs price \u00b7 19 days missed",
+      "note": "2 up, building again",
+      "milestone_text": "Elite banked \u00b7 6 to a new best",
+      "l10_text": "L10 5-5 \u00b7 +0.80u (flat -1.01u) \u00b7 needed 54% won 50% \u00b7 -0.4 wins vs price \u00b7 19 days missed",
       "pick": {
         "pick": "Siena Saints ML",
         "game": "Siena Saints @ Monmouth Hawks",
@@ -185,27 +185,39 @@
         "potential_profit_units": 0.3333,
         "potential_return_units": 1.3333,
         "start_utc": "2026-12-15T22:00:00+00:00",
-        "result": null
+        "result": "W"
       }
     },
     {
       "name": "Shark",
       "source": "human:shark",
       "record": {
-        "wins": 72,
+        "wins": 73,
         "losses": 65,
         "pushes": 1,
-        "current": 0,
+        "current": 1,
         "longest": 5,
-        "alive": false,
-        "pl_units": -30.71,
-        "pl_priced": 133,
-        "pl_settled": 138,
-        "pl_flat_units": -16.45,
+        "alive": true,
+        "pl_units": -29.95,
+        "pl_priced": 134,
+        "pl_settled": 139,
+        "pl_flat_units": -16.07,
         "next_wager_from_base": null,
-        "ramp_units": 1.0,
-        "loss_run": 1,
+        "ramp_units": 0.0,
+        "loss_run": 0,
         "recent": [
+          {
+            "report_date": "2026-12-15",
+            "pick": "Carolina Hurricanes ML",
+            "sport": "NHL",
+            "odds": -265,
+            "breakeven": 0.726,
+            "outcome": "W",
+            "units": 1.0,
+            "risk_units": 2.0,
+            "pl_units": 0.75,
+            "flat_pl_units": 0.38
+          },
           {
             "report_date": "2026-12-14",
             "pick": "Over 225.5",
@@ -313,45 +325,33 @@
             "risk_units": 2.0,
             "pl_units": 0.56,
             "flat_pl_units": 0.28
-          },
-          {
-            "report_date": "2026-12-05",
-            "pick": "Boston Celtics ML (1H)",
-            "sport": "NBA",
-            "odds": -175,
-            "breakeven": 0.636,
-            "outcome": "L",
-            "units": 1.0,
-            "risk_units": 1.0,
-            "pl_units": -1.0,
-            "flat_pl_units": -1.0
           }
         ],
         "l10": {
           "n": 10,
-          "wins": 6,
-          "losses": 4,
+          "wins": 7,
+          "losses": 3,
           "pushes": 0,
           "priced": 10,
-          "units": 0.43,
-          "flat_units": -0.98,
-          "needs": 0.636,
-          "won_rate": 0.6,
-          "expected_wins": 6.36,
-          "vs_price": -0.36
+          "units": 2.18,
+          "flat_units": 0.4,
+          "needs": 0.645,
+          "won_rate": 0.7,
+          "expected_wins": 6.45,
+          "vs_price": 0.55
         },
         "banked": "Contender",
         "next_milestone": {
           "at": 3,
           "label": "Survived",
-          "to_go": 3
+          "to_go": 2
         },
         "missed_days": 13,
         "journal": {}
       },
-      "note": "run ended \u2014 back to zero, and everyone starts there",
-      "milestone_text": "Contender banked",
-      "l10_text": "L10 6-4 \u00b7 +0.43u (flat -0.98u) \u00b7 needed 64% won 60% \u00b7 -0.4 wins vs price \u00b7 13 days missed",
+      "note": "1 up, building again",
+      "milestone_text": "Contender banked \u00b7 5 to a new best",
+      "l10_text": "L10 7-3 \u00b7 +2.18u (flat +0.40u) \u00b7 needed 64% won 70% \u00b7 +0.6 wins vs price \u00b7 13 days missed",
       "pick": {
         "pick": "Carolina Hurricanes ML",
         "game": "Carolina Hurricanes @ Columbus Blue Jackets",
@@ -363,12 +363,12 @@
         "line_pending": false,
         "units": 1,
         "base_units": 1.0,
-        "ramp_units": 1.0,
-        "risk_units": 2.0,
-        "potential_profit_units": 0.7547,
-        "potential_return_units": 2.7547,
+        "ramp_units": 0.0,
+        "risk_units": 1.0,
+        "potential_profit_units": 0.3774,
+        "potential_return_units": 1.3774,
         "start_utc": "2026-12-16T00:00:00+00:00",
-        "result": null
+        "result": "W"
       }
     }
   ]
