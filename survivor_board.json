@@ -1,9 +1,9 @@
 {
-  "day": "2026-12-15",
-  "deadline_utc": "2026-12-15T20:00:00+00:00",
+  "day": "2026-12-16",
+  "deadline_utc": "2026-12-16T22:00:00+00:00",
   "deadline_reason": "120 minutes before the earliest Streak game",
-  "earliest_start_utc": "2026-12-15T22:00:00+00:00",
-  "submitted_count": 2,
+  "earliest_start_utc": "2026-12-17T00:00:00+00:00",
+  "submitted_count": 1,
   "entries": [
     {
       "name": "Reaper",
@@ -170,22 +170,22 @@
       "milestone_text": "Elite banked \u00b7 6 to a new best",
       "l10_text": "L10 5-5 \u00b7 +0.80u (flat -1.01u) \u00b7 needed 54% won 50% \u00b7 -0.4 wins vs price \u00b7 19 days missed",
       "pick": {
-        "pick": "Siena Saints ML",
-        "game": "Siena Saints @ Monmouth Hawks",
-        "sport": "NCAAB",
-        "odds": -300,
-        "line": null,
-        "detail_text": "1u \u00b7 needs 75.0%",
-        "breakeven": 0.75,
+        "pick": "Boston Celtics -7.5 (1H)",
+        "game": "Washington Wizards @ Boston Celtics",
+        "sport": "NBA",
+        "odds": -105,
+        "line": -7.5,
+        "detail_text": "1u \u00b7 needs 51.2%",
+        "breakeven": 0.5122,
         "line_pending": false,
         "units": 1,
         "base_units": 1.0,
         "ramp_units": 0.0,
         "risk_units": 1.0,
-        "potential_profit_units": 0.3333,
-        "potential_return_units": 1.3333,
-        "start_utc": "2026-12-15T22:00:00+00:00",
-        "result": "W"
+        "potential_profit_units": 0.9524,
+        "potential_return_units": 1.9524,
+        "start_utc": "2026-12-17T00:00:00+00:00",
+        "result": null
       }
     },
     {
@@ -352,24 +352,7 @@
       "note": "1 up, building again",
       "milestone_text": "Contender banked \u00b7 5 to a new best",
       "l10_text": "L10 7-3 \u00b7 +2.18u (flat +0.40u) \u00b7 needed 64% won 70% \u00b7 +0.6 wins vs price \u00b7 13 days missed",
-      "pick": {
-        "pick": "Carolina Hurricanes ML",
-        "game": "Carolina Hurricanes @ Columbus Blue Jackets",
-        "sport": "NHL",
-        "odds": -265,
-        "line": null,
-        "detail_text": "1u \u00b7 needs 72.6%",
-        "breakeven": 0.726,
-        "line_pending": false,
-        "units": 1,
-        "base_units": 1.0,
-        "ramp_units": 0.0,
-        "risk_units": 1.0,
-        "potential_profit_units": 0.3774,
-        "potential_return_units": 1.3774,
-        "start_utc": "2026-12-16T00:00:00+00:00",
-        "result": "W"
-      }
+      "pick": null
     }
   ]
 }
