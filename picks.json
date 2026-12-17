@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-17",
+    "source_sport": "NHL",
+    "game": "Calgary Flames @ Tampa Bay Lightning",
+    "pick": "Tampa Bay Lightning -1.5",
+    "pick_display": "Tampa Bay Lightning -1.5",
+    "bet_type": "ATS",
+    "line": -1.5,
+    "price": 112.0,
+    "handicap": null,
+    "ccr": 7.0,
+    "ccr_avg": 7.0,
+    "tier": "",
+    "edge": 0,
+    "units": 0.5,
+    "result": null,
+    "profit_units": null,
+    "odds_origin": "free_pick_receipt",
+    "hash_id": "e18e10e0b4615b3b93f33255c67a0d7e63e234380d30fef69a880d3680e3fcdd"
+  },
+  {
     "date": "2026-12-16",
     "source_sport": "NBA",
     "game": "Washington Wizards @ Boston Celtics",
