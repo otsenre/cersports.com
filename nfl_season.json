@@ -3,12 +3,12 @@
   "name": "NFL Season Pass",
   "season": 2026,
   "full_price_usd": 1500,
-  "on_sale": true,
-  "price_usd": 329,
-  "weeks_remaining": 4,
-  "first_week": 15,
-  "closes_at_utc": "2026-12-16T16:45:00-08:00",
-  "checkout_url": "https://buy.stripe.com/00w7sM7DG4iH05T5LWbZe0A",
+  "on_sale": false,
+  "price_usd": null,
+  "weeks_remaining": 3,
+  "first_week": 16,
+  "closes_at_utc": null,
+  "checkout_url": null,
   "includes": "every remaining week's NFL Weekly card, pool sheet included",
-  "generated_at": "2026-12-10T00:55:02+00:00"
+  "generated_at": "2026-12-17T00:46:05+00:00"
 }
