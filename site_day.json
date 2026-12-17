@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:20:52.048978+00:00",
+  "generated_at": "2026-12-17T16:23:50.753492+00:00",
   "run_date": "2026-12-17",
   "as_of": "2026-12-16",
   "anchor": "2026-03-20",
@@ -8960,12 +8960,12 @@
       "NHL"
     ]
   },
-  "pickers_contributing": 18,
+  "pickers_contributing": 19,
   "morning_state": {
     "free_pick_site_published_at_utc": "2026-12-17T08:13:19-08:00",
     "free_pick_release_state": "released",
     "free_pick_release_at_utc": null,
-    "free_pick_published_at_utc": null
+    "free_pick_published_at_utc": "2026-12-17T16:23:21+00:00"
   },
   "paid_card_delivery": {
     "state": "live",
@@ -8984,7 +8984,7 @@
   "recap": {
     "recap_date": "2026-12-16",
     "run_date": "2026-12-17",
-    "generated_at_utc": "2026-12-17T16:21:28+00:00",
+    "generated_at_utc": "2026-12-17T16:24:24+00:00",
     "final": true,
     "card": {
       "n": 6,
@@ -9403,6 +9403,6 @@
     "paid_card_session_id": "paid_card_session:PAID_CARD_SESSION_V1:2026-12-17",
     "paid_card_session_state": "RELEASED",
     "first_leg_time": "4:00 PM PT",
-    "updated_pt": "8:21 AM PT"
+    "updated_pt": "8:24 AM PT"
   }
 }
