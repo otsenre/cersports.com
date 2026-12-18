@@ -1258,7 +1258,7 @@ footer {
          NEVER names the pick, sport or game of an open Single. -->
     <a class="single-band" id="singleBand" href="single.html">
       <div class="sb-name">THE <em>SINGLE</em></div>
-      <div class="sb-line" id="singleLine">One high-conviction pick, sold on its own — offered only when the board produces one.
+      <div class="sb-line" id="singleLine">One high-conviction pick, sold on its own — offered only when a pick clears the bar, at most once a week.
         <span class="sb-meta" id="singleMeta">three per offer</span></div>
       <div class="sb-cta" id="singleCta">How it works →</div>
     </a>
@@ -1889,7 +1889,7 @@ async function loadSingleBand() {
     const last = d.last_offer_date
       ? new Date(d.last_offer_date + 'T12:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})
       : null;
-    say('One high-conviction pick, sold on its own — offered only when the board produces one.',
+    say('One high-conviction pick, sold on its own — offered only when a pick clears the bar, at most once a week.',
         [price, 'three per offer', rec, last ? `last: ${last}` : ''].filter(Boolean).join(' · '),
         'How it works →');
   }
