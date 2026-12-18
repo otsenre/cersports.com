@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-18",
+    "source_sport": "NBA",
+    "game": "Sacramento Kings @ New Orleans Pelicans",
+    "pick": "New Orleans Pelicans -8.5",
+    "pick_display": "New Orleans Pelicans -8.5",
+    "bet_type": "ATS",
+    "line": -8.5,
+    "price": -104.0,
+    "handicap": null,
+    "ccr": 5.5,
+    "ccr_avg": 5.5,
+    "tier": "",
+    "edge": 0,
+    "units": 0.75,
+    "result": null,
+    "profit_units": null,
+    "odds_origin": "free_pick_receipt",
+    "hash_id": "95c09137f39d2c931f3fcfe58a03828771786aaa9f0957b61d80ae71e0807b37"
+  },
+  {
     "date": "2026-12-17",
     "source_sport": "NHL",
     "game": "Calgary Flames @ Tampa Bay Lightning",
