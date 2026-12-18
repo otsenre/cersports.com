@@ -9,20 +9,32 @@
       "name": "Shark",
       "source": "human:shark",
       "record": {
-        "wins": 74,
+        "wins": 75,
         "losses": 65,
         "pushes": 1,
-        "current": 2,
+        "current": 3,
         "longest": 5,
         "alive": true,
-        "pl_units": -29.0,
-        "pl_priced": 135,
-        "pl_settled": 140,
-        "pl_flat_units": -15.12,
+        "pl_units": -28.12,
+        "pl_priced": 136,
+        "pl_settled": 141,
+        "pl_flat_units": -14.23,
         "next_wager_from_base": null,
         "ramp_units": 0.0,
         "loss_run": 0,
         "recent": [
+          {
+            "report_date": "2026-12-17",
+            "pick": "San Francisco 49ers -9.5",
+            "sport": "NFL",
+            "odds": -113,
+            "breakeven": 0.531,
+            "outcome": "W",
+            "units": 1.0,
+            "risk_units": 1.0,
+            "pl_units": 0.89,
+            "flat_pl_units": 0.89
+          },
           {
             "report_date": "2026-12-16",
             "pick": "Boston Celtics -2.5 (1H)",
@@ -130,45 +142,33 @@
             "risk_units": 2.0,
             "pl_units": 0.44,
             "flat_pl_units": 0.22
-          },
-          {
-            "report_date": "2026-12-07",
-            "pick": "Over 51 51.0",
-            "sport": "NFL",
-            "odds": -110,
-            "breakeven": 0.524,
-            "outcome": "L",
-            "units": 1.0,
-            "risk_units": 1.0,
-            "pl_units": -1.0,
-            "flat_pl_units": -1.0
           }
         ],
         "l10": {
           "n": 10,
-          "wins": 7,
-          "losses": 3,
+          "wins": 8,
+          "losses": 2,
           "pushes": 0,
           "priced": 10,
-          "units": 2.57,
-          "flat_units": 1.07,
-          "needs": 0.617,
-          "won_rate": 0.7,
-          "expected_wins": 6.17,
-          "vs_price": 0.83
+          "units": 4.46,
+          "flat_units": 2.96,
+          "needs": 0.618,
+          "won_rate": 0.8,
+          "expected_wins": 6.18,
+          "vs_price": 1.82
         },
         "banked": "Contender",
         "next_milestone": {
-          "at": 3,
-          "label": "Survived",
-          "to_go": 1
+          "at": 5,
+          "label": "Contender",
+          "to_go": 2
         },
         "missed_days": 13,
         "journal": {}
       },
-      "note": "2 up, building again",
-      "milestone_text": "Contender banked \u00b7 4 to a new best",
-      "l10_text": "L10 7-3 \u00b7 +2.57u (flat +1.07u) \u00b7 needed 62% won 70% \u00b7 +0.8 wins vs price \u00b7 13 days missed",
+      "note": "3 straight, best is 5",
+      "milestone_text": "Contender banked \u00b7 3 to a new best",
+      "l10_text": "L10 8-2 \u00b7 +4.46u (flat +2.96u) \u00b7 needed 62% won 80% \u00b7 +1.8 wins vs price \u00b7 13 days missed",
       "pick": {
         "pick": "San Francisco 49ers -9.5",
         "game": "San Francisco 49ers @ Los Angeles Chargers",
@@ -185,7 +185,7 @@
         "potential_profit_units": 0.885,
         "potential_return_units": 1.885,
         "start_utc": "2026-12-18T01:15:00+00:00",
-        "result": null
+        "result": "W"
       }
     },
     {
