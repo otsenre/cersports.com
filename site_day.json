@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:57:52.335702+00:00",
+  "generated_at": "2026-12-19T17:01:36.925631+00:00",
   "run_date": "2026-12-19",
   "as_of": "2026-12-18",
   "anchor": "2026-03-20",
@@ -8984,7 +8984,7 @@
     "free_pick_site_published_at_utc": "2026-12-19T08:29:00-08:00",
     "free_pick_release_state": "released",
     "free_pick_release_at_utc": null,
-    "free_pick_published_at_utc": null
+    "free_pick_published_at_utc": "2026-12-19T17:00:37+00:00"
   },
   "paid_card_delivery": {
     "state": "live",
@@ -9004,7 +9004,7 @@
   "recap": {
     "recap_date": "2026-12-18",
     "run_date": "2026-12-19",
-    "generated_at_utc": "2026-12-19T16:58:28+00:00",
+    "generated_at_utc": "2026-12-19T17:02:25+00:00",
     "final": true,
     "card": {
       "n": 7,
@@ -9433,6 +9433,6 @@
     "paid_card_session_id": "paid_card_session:PAID_CARD_SESSION_V1:2026-12-19",
     "paid_card_session_state": "RELEASED",
     "first_leg_time": "9:30 AM PT",
-    "updated_pt": "8:58 AM PT"
+    "updated_pt": "9:02 AM PT"
   }
 }
