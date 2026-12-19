@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-19",
+    "source_sport": "EPL",
+    "game": "Tottenham Hotspur @ Liverpool",
+    "pick": "Under 3.5",
+    "pick_display": "Under 3.5",
+    "bet_type": "Total",
+    "line": 3.5,
+    "price": -150.0,
+    "handicap": null,
+    "ccr": 5.5,
+    "ccr_avg": 5.5,
+    "tier": "",
+    "edge": 0,
+    "units": 0.75,
+    "result": null,
+    "profit_units": null,
+    "odds_origin": "free_pick_receipt",
+    "hash_id": "7fb966dbf6771798f808815bec47355303543cfd91f617443a60c42f2ed61a1f"
+  },
+  {
     "date": "2026-12-18",
     "source_sport": "NBA",
     "game": "Sacramento Kings @ New Orleans Pelicans",
