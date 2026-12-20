@@ -1,6 +1,6 @@
 {
   "contract": 2,
-  "generated_utc": "2026-12-20T18:24:53+00:00",
+  "generated_utc": "2026-12-20T18:53:48+00:00",
   "products": {
     "free": {
       "todays_pick": {
@@ -222,7 +222,7 @@
       "streak": "3W",
       "today": {
         "day": "2026-12-20",
-        "pick": "Indiana Pacers ML",
+        "pick": "",
         "result": "PENDING"
       }
     },
@@ -312,7 +312,7 @@
       "streak": "",
       "today": {
         "day": "2026-12-20",
-        "pick": "Anchor ticket",
+        "pick": "",
         "result": "PENDING"
       }
     },
@@ -402,7 +402,7 @@
       "streak": "",
       "today": {
         "day": "2026-12-20",
-        "pick": "Syndicate Session",
+        "pick": "",
         "result": "PENDING"
       }
     },

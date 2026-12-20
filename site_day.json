@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:25:14.677020+00:00",
+  "generated_at": "2026-12-20T18:54:09.182914+00:00",
   "run_date": "2026-12-20",
   "as_of": "2026-12-19",
   "anchor": "2026-03-20",
@@ -9038,7 +9038,7 @@
   "recap": {
     "recap_date": "2026-12-19",
     "run_date": "2026-12-20",
-    "generated_at_utc": "2026-12-20T18:25:48+00:00",
+    "generated_at_utc": "2026-12-20T18:54:54+00:00",
     "final": true,
     "card": {
       "n": 7,
@@ -9488,6 +9488,6 @@
     "paid_card_session_id": "paid_card_session:PAID_CARD_SESSION_V1:2026-12-20",
     "paid_card_session_state": "RELEASED",
     "first_leg_time": "2:00 PM PT",
-    "updated_pt": "10:25 AM PT"
+    "updated_pt": "10:54 AM PT"
   }
 }
