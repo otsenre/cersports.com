@@ -6,7 +6,7 @@
 <title>The Single — CERSports</title>
 <meta name="description" content="One high-conviction pick, sold on its own with the full research attached. Offered only when a pick clears the bar, and at most once a week. Three per offer. Every result public, losses included.">
 <meta property="og:title" content="The Single — CERSports">
-<meta property="og:description" content="One pick. Full research. Three per offer. At most once a week, and only when a pick clears the bar.">
+<meta property="og:description" content="One pick. Full research. Three per offer. Only when a pick from a proven lane clears the bar, never more than once a day.">
 <meta property="og:image" content="https://cersports.com/og-image.jpg">
 <link rel="icon" href="/favicon.png">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;1,700;1,800&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
@@ -154,14 +154,14 @@ footer { border-top: 1px solid var(--border); padding: 40px 0 54px; }
   <header class="hero">
     <div class="eyebrow">One pick · sold on its own</div>
     <h1>THE <em>SINGLE</em></h1>
-    <p class="lede">One high-conviction selection with the full research attached — offered only when a pick clears the bar, and never more than once a week. Most days nothing does.</p>
+    <p class="lede">One high-conviction selection with the full research attached — offered only when a pick clears the bar. Most days nothing does.</p>
     <div class="price" id="price"> <small>three per offer</small></div>
   </header>
 
   <div class="status" id="status">
     <div>
       <div class="st-head" id="stHead">No Single is open right now.</div>
-      <div class="st-sub" id="stSub">Offers open when one qualifies and close at its kickoff</div>
+      <div class="st-sub" id="stSub">Offers open when one qualifies and close 30 minutes before its game</div>
       <div class="spots" id="spots" hidden></div>
     </div>
     <a class="btn" id="buy" href="#" hidden>Buy the Single</a>
@@ -169,9 +169,10 @@ footer { border-top: 1px solid var(--border); padding: 40px 0 54px; }
 
   <section class="block prose">
     <h2>What you get</h2>
-    <p><b>One pick, and why.</b> The selection, the line and price it was taken at, the confidence behind it, and every one of our pickers who backed it — each with their own reasoning.</p>
+    <p><b>One pick, and why.</b> The selection, the line and price it was taken at, and the proven lane behind it with that lane’s own tracked record: how many bets, its return, and its worst case. Anyone else of ours who backed the same pick, and every other pick that cleared the bar that day and was passed over.</p>
     <p><b>The bar it cleared.</b> A Single comes only from a <b>proven lane</b>: one of our pickers in one sport and one market, whose record has held up over at least 100 tracked bets at standard market prices (even a conservative estimate of its return is positive), and kept holding over the next 25. We hold a lane back while its recent results are slowing or fading. And it is chosen only on a day with a full board to choose from. If nothing clears the bar, there is no Single. We would rather sell nothing.</p>
-    <p><b>At most once a week.</b> After a Single is offered, the next one can’t be offered for seven days, even if another pick clears the bar. It keeps the Single rare, which is the point of it.</p>
+    <p><b>The first ten are free.</b> The first ten Singles from a proven lane are given away, shown here before their game, so the record is built in public and you can see exactly what a Single is before you buy one.</p>
+    <p><b>The record sets how often.</b> After that, the Single’s own results decide how often one is sold, measured against what a buyer has to beat once the price is included. A strong record: as often as a pick qualifies, never more than once a day. A weaker one: twice a week, or once. If it stops beating the market, it goes back to free until it does.</p>
     <p><b>Delivered by email</b> within 15 minutes of purchase, before the game starts. Buy on a day with no open offer and nothing is charged — the button only exists while one is open.</p>
     <p><b>Three per offer.</b> Each Single is sold to at most three people. When they’re gone, it’s closed. <a href="/#pricing">Seat holders</a> receive every Single automatically, outside those three.</p>
   </section>
@@ -198,12 +199,12 @@ footer { border-top: 1px solid var(--border); padding: 40px 0 54px; }
         <tbody id="hist"><tr><td colspan="5" class="empty">Loading…</td></tr></tbody>
       </table>
     </div>
-    <p class="note">Every settled Single is listed, losses included. An open Single never appears here until its game has started. The Singles listed through December 15, 2026 were chosen under an earlier rule: agreement among several of our pickers. Since then, a Single comes only from a proven lane.</p>
+    <p class="note">Every settled Single is listed, losses included, free samples too. An open Single that is for sale never appears here until its game has started. This record starts with the first Single from a proven lane. Singles chosen under the earlier rule (agreement among several of our pickers, through December 15, 2026) are kept as their own record and are not part of this one.</p>
   </section>
 
   <section class="block">
-    <h2>What arrives</h2>
-    <p class="note" style="margin:0 0 20px">The most recent settled Single, exactly as its buyers received it.</p>
+    <h2 id="arrivesHead">What arrives</h2>
+    <p class="note" id="arrivesNote" style="margin:0 0 20px">The most recent settled Single, exactly as its buyers received it.</p>
     <div class="dossier" id="dossier"><div class="empty">Loading…</div></div>
   </section>
 
@@ -241,6 +242,13 @@ function renderStatus(d) {
   const s = d.sale || {}, el = document.getElementById('status');
   const head = document.getElementById('stHead'), sub = document.getElementById('stSub');
   const spots = document.getElementById('spots'), buy = document.getElementById('buy');
+  const fs = d.free_sample;
+  if (fs && fs.pick) {
+    el.classList.add('is-open');
+    head.textContent = `Today’s Single is free — ${fs.of ? `free sample ${fs.n} of ${fs.of}` : 'a free sample'}`;
+    sub.textContent = `${fs.pick.pick} ${odds(fs.pick.odds)} · ${fs.pick.game_time_pt || ''} · the full Single is below`;
+    return;
+  }
   if (s.state === 'open' && s.checkout_url) {
     el.classList.add('is-open');
     head.textContent = `A Single is open — ${s.remaining} of ${s.limit} left`;
@@ -260,7 +268,7 @@ function renderStatus(d) {
     head.textContent = 'No Single is open right now.';
     sub.textContent = d.last_offer_date
       ? `Last offered ${day(d.last_offer_date)} · offers open when one qualifies`
-      : 'Offers open when one qualifies and close at its kickoff';
+      : 'Offers open when one qualifies and close 30 minutes before its game';
   }
 }
 
@@ -270,7 +278,7 @@ function renderRecord(d) {
   document.getElementById('fUnits').textContent = r.net_units == null ? '—' : (r.net_units > 0 ? '+' : '') + r.net_units.toFixed(2);
   document.getElementById('fRoi').textContent = r.roi_pct == null ? '—' : (r.roi_pct > 0 ? '+' : '') + r.roi_pct.toFixed(1) + '%';
   document.getElementById('fN').textContent = r.settled ?? '—';
-  if (r.small_sample) document.getElementById('sampleNote').textContent =
+  if (r.small_sample && r.settled) document.getElementById('sampleNote').textContent =
     `Small sample: ${r.settled} settled. A handful of results says very little about what comes next — judge it after thirty, not ${r.settled}.`;
   const rows = (d.history || []).map(h => `<tr>
       <td class="num">${esc(day(h.date))}</td>
@@ -283,19 +291,31 @@ function renderRecord(d) {
 }
 
 function renderSample(d) {
-  const s = d.sample, el = document.getElementById('dossier');
+  const free = d.free_sample && d.free_sample.pick ? d.free_sample : null;
+  const s = free || d.sample, el = document.getElementById('dossier');
+  if (free) {
+    document.getElementById('arrivesHead').textContent = 'Today’s Single, free';
+    document.getElementById('arrivesNote').textContent =
+      'The whole Single, exactly as a buyer will receive it, given away before its game. Its result posts in the record once it settles.';
+  }
   if (!s || !s.pick) { el.innerHTML = '<div class="empty">The first sample appears once a Single settles.</div>'; return; }
-  const p = s.pick, f = s.field || {};
+  const p = s.pick, f = s.field || {}, ln = s.lane;
   const srcs = (s.sources || []).map(x => `<div class="src">
-      <div class="who">${esc(x.persona)}<span>CCR ${esc(x.ccr)} · ${esc(odds(x.odds))}</span></div>
+      <div class="who">${esc(x.persona)}<span>${ln ? '' : `CCR ${esc(x.ccr)} · `}${esc(odds(x.odds))}</span></div>
       ${x.rationale ? `<div class="why">${esc(x.rationale)}</div>` : ''}</div>`).join('');
+  const why = ln ? `<h3>WHY IT QUALIFIED</h3>
+    <div class="d-meta">From a proven lane: ${esc(ln.persona)}, ${esc(ln.sport)} ${esc(ln.market)}</div>
+    <div class="d-meta">${esc(ln.tracked_bets)} tracked bets at market prices · return ${ln.roi == null ? '—' : pct(ln.roi)} ·
+      worst case ${ln.worst_case_roi == null ? '—' : pct(ln.worst_case_roi)}</div>` : '';
+  const passed = (s.passed_over || []).map(c => `<div class="d-meta">${esc(c.pick)} ${esc(odds(c.odds))}</div>`).join('');
   el.innerHTML = `
     <div class="d-pick">${esc(p.pick)} <span style="color:var(--muted)">${esc(odds(p.odds))}</span></div>
     <div class="d-meta">${esc(p.sport)} · ${esc(p.game)} · ${esc(p.game_time_pt)}</div>
-    <div class="d-meta">CCR ${esc(p.ccr)} · backed by ${esc(p.n_sources)} pickers ·
-      chosen from ${esc(f.candidates)} candidates across ${esc(f.events)} events</div>
-    <h3>WHO BACKED IT</h3>${srcs}
-    <h3>RESULT</h3><span class="res ${esc(s.result)}">${esc({W: 'WIN', L: 'LOSS', P: 'PUSH'}[s.result] || s.result)}</span>`;
+    <div class="d-meta">${ln ? '' : `CCR ${esc(p.ccr)} · backed by ${esc(p.n_sources)} pickers · `}chosen from ${esc(f.candidates)} candidates across ${esc(f.events)} events</div>
+    ${why}
+    ${srcs ? `<h3>${ln ? 'ALSO BACKED BY' : 'WHO BACKED IT'}</h3>${srcs}` : ''}
+    ${passed ? `<h3>ALSO CLEARED THE BAR (NOT TAKEN)</h3>${passed}` : ''}
+    ${s.result ? `<h3>RESULT</h3><span class="res ${esc(s.result)}">${esc({W: 'WIN', L: 'LOSS', P: 'PUSH'}[s.result] || s.result)}</span>` : ''}`;
   // THE MATH IS AT TODAY'S PRICE. The sample is the worked example (its odds),
   // but the fee is what a buyer pays NOW -- the sample may have sold at an
   // older price ($350 before 2026-10-03), which next to a $500 headline read as
