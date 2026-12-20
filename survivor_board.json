@@ -9,20 +9,32 @@
       "name": "Shark",
       "source": "human:shark",
       "record": {
-        "wins": 75,
+        "wins": 76,
         "losses": 65,
         "pushes": 1,
-        "current": 3,
+        "current": 4,
         "longest": 5,
         "alive": true,
-        "pl_units": -28.12,
-        "pl_priced": 136,
-        "pl_settled": 141,
-        "pl_flat_units": -14.23,
+        "pl_units": -26.82,
+        "pl_priced": 137,
+        "pl_settled": 142,
+        "pl_flat_units": -12.93,
         "next_wager_from_base": null,
         "ramp_units": 0.0,
         "loss_run": 0,
         "recent": [
+          {
+            "report_date": "2026-12-19",
+            "pick": "Los Angeles Lakers ML (1H)",
+            "sport": "NBA",
+            "odds": 130,
+            "breakeven": 0.435,
+            "outcome": "W",
+            "units": 1.0,
+            "risk_units": 1.0,
+            "pl_units": 1.3,
+            "flat_pl_units": 1.3
+          },
           {
             "report_date": "2026-12-17",
             "pick": "San Francisco 49ers -9.5",
@@ -130,18 +142,6 @@
             "risk_units": 1.0,
             "pl_units": 0.45,
             "flat_pl_units": 0.45
-          },
-          {
-            "report_date": "2026-12-08",
-            "pick": "Carolina Hurricanes ML",
-            "sport": "NHL",
-            "odds": -450,
-            "breakeven": 0.818,
-            "outcome": "W",
-            "units": 1.0,
-            "risk_units": 2.0,
-            "pl_units": 0.44,
-            "flat_pl_units": 0.22
           }
         ],
         "l10": {
@@ -150,25 +150,25 @@
           "losses": 2,
           "pushes": 0,
           "priced": 10,
-          "units": 4.46,
-          "flat_units": 2.96,
-          "needs": 0.618,
+          "units": 5.32,
+          "flat_units": 4.04,
+          "needs": 0.58,
           "won_rate": 0.8,
-          "expected_wins": 6.18,
-          "vs_price": 1.82
+          "expected_wins": 5.8,
+          "vs_price": 2.2
         },
         "banked": "Contender",
         "next_milestone": {
           "at": 5,
           "label": "Contender",
-          "to_go": 2
+          "to_go": 1
         },
         "missed_days": 14,
         "journal": {}
       },
-      "note": "3 straight, best is 5",
-      "milestone_text": "Contender banked \u00b7 3 to a new best",
-      "l10_text": "L10 8-2 \u00b7 +4.46u (flat +2.96u) \u00b7 needed 62% won 80% \u00b7 +1.8 wins vs price \u00b7 14 days missed",
+      "note": "4 straight, best is 5",
+      "milestone_text": "Contender banked \u00b7 2 to a new best",
+      "l10_text": "L10 8-2 \u00b7 +5.32u (flat +4.04u) \u00b7 needed 58% won 80% \u00b7 +2.2 wins vs price \u00b7 14 days missed",
       "pick": {
         "pick": "Los Angeles Lakers ML (1H)",
         "game": "Los Angeles Lakers @ Denver Nuggets",
@@ -185,7 +185,7 @@
         "potential_profit_units": 1.3,
         "potential_return_units": 2.3,
         "start_utc": "2026-12-20T02:00:00+00:00",
-        "result": null
+        "result": "W"
       }
     },
     {
