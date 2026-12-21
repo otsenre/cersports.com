@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-21",
+    "source_sport": "EPL",
+    "game": "Aston Villa @ Chelsea",
+    "pick": "Under 3.5",
+    "pick_display": "Under 3.5",
+    "bet_type": "Total",
+    "line": 3.5,
+    "price": -165.0,
+    "handicap": null,
+    "ccr": 5.0,
+    "ccr_avg": 5.0,
+    "tier": "",
+    "edge": 0,
+    "units": 1.0,
+    "result": null,
+    "profit_units": null,
+    "odds_origin": "free_pick_receipt",
+    "hash_id": "a06cad244fa453825c77e774ce2c451bff38c712beb17f26225fee843225e092"
+  },
+  {
     "date": "2026-12-20",
     "source_sport": "NHL",
     "game": "Anaheim Ducks @ Edmonton Oilers",
