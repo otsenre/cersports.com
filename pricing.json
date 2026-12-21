@@ -2,10 +2,10 @@
   "fee_share": 0.03,
   "card": {
     "units_per_day": 5.447,
-    "picks_per_day": 5.18,
+    "picks_per_day": 5.19,
     "mean_units": 1.05,
     "lookback_days": 90,
-    "through": "2026-12-19"
+    "through": "2026-12-20"
   },
   "tiers": [
     {
@@ -42,5 +42,5 @@
     }
   ],
   "nfl_season": null,
-  "generated_at": "2026-12-20T14:15:06+00:00"
+  "generated_at": "2026-12-21T14:15:08+00:00"
 }
