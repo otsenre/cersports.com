@@ -3,7 +3,7 @@
   "deadline_utc": "2026-12-22T23:00:00+00:00",
   "deadline_reason": "120 minutes before the earliest Streak game",
   "earliest_start_utc": "2026-12-23T01:00:00+00:00",
-  "submitted_count": 1,
+  "submitted_count": 2,
   "entries": [
     {
       "name": "Reaper",
@@ -169,7 +169,24 @@
       "note": "run ended \u2014 back to zero, and everyone starts there",
       "milestone_text": "Elite banked",
       "l10_text": "L10 3-7 \u00b7 -8.66u (flat -4.70u) \u00b7 needed 53% won 30% \u00b7 -2.3 wins vs price \u00b7 21 days missed",
-      "pick": null
+      "pick": {
+        "pick": "Over 6.5",
+        "game": "San Jose Sharks @ Seattle Kraken",
+        "sport": "NHL",
+        "odds": -140,
+        "line": 6.5,
+        "detail_text": "1u \u00b7 needs 58.3%",
+        "breakeven": 0.5833,
+        "line_pending": false,
+        "units": 1,
+        "base_units": 1.0,
+        "ramp_units": 4.0,
+        "risk_units": 5.0,
+        "potential_profit_units": 3.5714,
+        "potential_return_units": 8.5714,
+        "start_utc": "2026-12-23T02:40:00+00:00",
+        "result": null
+      }
     },
     {
       "name": "Shark",
