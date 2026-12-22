@@ -10,19 +10,31 @@
       "source": "human:reaper",
       "record": {
         "wins": 66,
-        "losses": 70,
+        "losses": 71,
         "pushes": 1,
         "current": 0,
         "longest": 7,
         "alive": false,
-        "pl_units": -24.97,
-        "pl_priced": 137,
-        "pl_settled": 137,
-        "pl_flat_units": -11.71,
+        "pl_units": -28.97,
+        "pl_priced": 138,
+        "pl_settled": 138,
+        "pl_flat_units": -12.71,
         "next_wager_from_base": null,
-        "ramp_units": 3.0,
-        "loss_run": 3,
+        "ramp_units": 4.0,
+        "loss_run": 4,
         "recent": [
+          {
+            "report_date": "2026-12-21",
+            "pick": "Under 234.5",
+            "sport": "NBA",
+            "odds": -112,
+            "breakeven": 0.528,
+            "outcome": "L",
+            "units": 1.0,
+            "risk_units": 4.0,
+            "pl_units": -4.0,
+            "flat_pl_units": -1.0
+          },
           {
             "report_date": "2026-12-20",
             "pick": "Denver Broncos -6.5",
@@ -130,18 +142,6 @@
             "risk_units": 3.0,
             "pl_units": -3.0,
             "flat_pl_units": -1.0
-          },
-          {
-            "report_date": "2026-12-09",
-            "pick": "Michigan Wolverines -5.5",
-            "sport": "NCAAB",
-            "odds": -109,
-            "breakeven": 0.522,
-            "outcome": "L",
-            "units": 1.0,
-            "risk_units": 2.0,
-            "pl_units": -2.0,
-            "flat_pl_units": -1.0
           }
         ],
         "l10": {
@@ -150,12 +150,12 @@
           "losses": 7,
           "pushes": 0,
           "priced": 10,
-          "units": -6.66,
+          "units": -8.66,
           "flat_units": -4.7,
-          "needs": 0.532,
+          "needs": 0.533,
           "won_rate": 0.3,
-          "expected_wins": 5.32,
-          "vs_price": -2.32
+          "expected_wins": 5.33,
+          "vs_price": -2.33
         },
         "banked": "Elite",
         "next_milestone": {
@@ -168,7 +168,7 @@
       },
       "note": "run ended \u2014 back to zero, and everyone starts there",
       "milestone_text": "Elite banked",
-      "l10_text": "L10 3-7 \u00b7 -6.66u (flat -4.70u) \u00b7 needed 53% won 30% \u00b7 -2.3 wins vs price \u00b7 21 days missed",
+      "l10_text": "L10 3-7 \u00b7 -8.66u (flat -4.70u) \u00b7 needed 53% won 30% \u00b7 -2.3 wins vs price \u00b7 21 days missed",
       "pick": {
         "pick": "Under 234.5",
         "game": "Chicago Bulls @ Miami Heat",
@@ -180,12 +180,12 @@
         "line_pending": false,
         "units": 1,
         "base_units": 1.0,
-        "ramp_units": 3.0,
-        "risk_units": 4.0,
-        "potential_profit_units": 3.5714,
-        "potential_return_units": 7.5714,
+        "ramp_units": 4.0,
+        "risk_units": 5.0,
+        "potential_profit_units": 4.4643,
+        "potential_return_units": 9.4643,
         "start_utc": "2026-12-22T00:30:00+00:00",
-        "result": null
+        "result": "L"
       }
     },
     {
@@ -194,18 +194,30 @@
       "record": {
         "wins": 76,
         "losses": 66,
-        "pushes": 1,
+        "pushes": 2,
         "current": 0,
         "longest": 5,
         "alive": false,
         "pl_units": -27.82,
-        "pl_priced": 138,
-        "pl_settled": 143,
+        "pl_priced": 139,
+        "pl_settled": 144,
         "pl_flat_units": -13.93,
         "next_wager_from_base": null,
         "ramp_units": 1.0,
         "loss_run": 1,
         "recent": [
+          {
+            "report_date": "2026-12-21",
+            "pick": "Los Angeles Lakers ML (1H)",
+            "sport": "NBA",
+            "odds": -305,
+            "breakeven": 0.753,
+            "outcome": "P",
+            "units": 1.0,
+            "risk_units": 2.0,
+            "pl_units": 0.0,
+            "flat_pl_units": 0.0
+          },
           {
             "report_date": "2026-12-20",
             "pick": "Boston Celtics -4.5 (1H)",
@@ -313,32 +325,20 @@
             "risk_units": 1.0,
             "pl_units": 0.24,
             "flat_pl_units": 0.24
-          },
-          {
-            "report_date": "2026-12-10",
-            "pick": "Houston Rockets -1.5 (1H)",
-            "sport": "NBA",
-            "odds": -109,
-            "breakeven": 0.522,
-            "outcome": "W",
-            "units": 1.0,
-            "risk_units": 1.0,
-            "pl_units": 0.92,
-            "flat_pl_units": 0.92
           }
         ],
         "l10": {
           "n": 10,
-          "wins": 7,
+          "wins": 6,
           "losses": 3,
-          "pushes": 0,
-          "priced": 10,
-          "units": 3.87,
-          "flat_units": 2.59,
-          "needs": 0.562,
-          "won_rate": 0.7,
-          "expected_wins": 5.62,
-          "vs_price": 1.38
+          "pushes": 1,
+          "priced": 9,
+          "units": 2.95,
+          "flat_units": 1.67,
+          "needs": 0.567,
+          "won_rate": 0.667,
+          "expected_wins": 5.1,
+          "vs_price": 0.9
         },
         "banked": "Contender",
         "next_milestone": {
@@ -351,7 +351,7 @@
       },
       "note": "run ended \u2014 back to zero, and everyone starts there",
       "milestone_text": "Contender banked",
-      "l10_text": "L10 7-3 \u00b7 +3.87u (flat +2.59u) \u00b7 needed 56% won 70% \u00b7 +1.4 wins vs price \u00b7 14 days missed",
+      "l10_text": "L10 6-3-1 \u00b7 +2.95u (flat +1.67u) \u00b7 needed 57% won 67% \u00b7 +0.9 wins vs price \u00b7 14 days missed",
       "pick": {
         "pick": "Los Angeles Lakers ML (1H)",
         "game": "Indiana Pacers @ Los Angeles Lakers",
@@ -368,7 +368,7 @@
         "potential_profit_units": 0.6557,
         "potential_return_units": 2.6557,
         "start_utc": "2026-12-22T03:00:00+00:00",
-        "result": null
+        "result": "P"
       }
     }
   ]
