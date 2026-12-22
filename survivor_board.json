@@ -1,9 +1,9 @@
 {
-  "day": "2026-12-21",
-  "deadline_utc": "2026-12-21T22:30:00+00:00",
+  "day": "2026-12-22",
+  "deadline_utc": "2026-12-22T23:00:00+00:00",
   "deadline_reason": "120 minutes before the earliest Streak game",
-  "earliest_start_utc": "2026-12-22T00:30:00+00:00",
-  "submitted_count": 2,
+  "earliest_start_utc": "2026-12-23T01:00:00+00:00",
+  "submitted_count": 1,
   "entries": [
     {
       "name": "Reaper",
@@ -169,24 +169,7 @@
       "note": "run ended \u2014 back to zero, and everyone starts there",
       "milestone_text": "Elite banked",
       "l10_text": "L10 3-7 \u00b7 -8.66u (flat -4.70u) \u00b7 needed 53% won 30% \u00b7 -2.3 wins vs price \u00b7 21 days missed",
-      "pick": {
-        "pick": "Under 234.5",
-        "game": "Chicago Bulls @ Miami Heat",
-        "sport": "NBA",
-        "odds": -112,
-        "line": 234.5,
-        "detail_text": "1u \u00b7 needs 52.8%",
-        "breakeven": 0.5283,
-        "line_pending": false,
-        "units": 1,
-        "base_units": 1.0,
-        "ramp_units": 4.0,
-        "risk_units": 5.0,
-        "potential_profit_units": 4.4643,
-        "potential_return_units": 9.4643,
-        "start_utc": "2026-12-22T00:30:00+00:00",
-        "result": "L"
-      }
+      "pick": null
     },
     {
       "name": "Shark",
@@ -353,22 +336,22 @@
       "milestone_text": "Contender banked",
       "l10_text": "L10 6-3-1 \u00b7 +2.95u (flat +1.67u) \u00b7 needed 57% won 67% \u00b7 +0.9 wins vs price \u00b7 14 days missed",
       "pick": {
-        "pick": "Los Angeles Lakers ML (1H)",
-        "game": "Indiana Pacers @ Los Angeles Lakers",
+        "pick": "Oklahoma City Thunder -1.5",
+        "game": "Detroit Pistons @ Oklahoma City Thunder",
         "sport": "NBA",
-        "odds": -305,
-        "line": null,
-        "detail_text": "1u \u00b7 needs 75.3%",
-        "breakeven": 0.7531,
+        "odds": -110,
+        "line": -1.5,
+        "detail_text": "1u \u00b7 needs 52.4%",
+        "breakeven": 0.5238,
         "line_pending": false,
         "units": 1,
         "base_units": 1.0,
         "ramp_units": 1.0,
         "risk_units": 2.0,
-        "potential_profit_units": 0.6557,
-        "potential_return_units": 2.6557,
-        "start_utc": "2026-12-22T03:00:00+00:00",
-        "result": "P"
+        "potential_profit_units": 1.8182,
+        "potential_return_units": 3.8182,
+        "start_utc": "2026-12-23T01:00:00+00:00",
+        "result": null
       }
     }
   ]
