@@ -9,20 +9,32 @@
       "name": "Reaper",
       "source": "human:reaper",
       "record": {
-        "wins": 66,
+        "wins": 67,
         "losses": 71,
         "pushes": 1,
-        "current": 0,
+        "current": 1,
         "longest": 7,
-        "alive": false,
-        "pl_units": -28.97,
-        "pl_priced": 138,
-        "pl_settled": 138,
-        "pl_flat_units": -12.71,
+        "alive": true,
+        "pl_units": -25.39,
+        "pl_priced": 139,
+        "pl_settled": 139,
+        "pl_flat_units": -11.99,
         "next_wager_from_base": null,
-        "ramp_units": 4.0,
-        "loss_run": 4,
+        "ramp_units": 0.0,
+        "loss_run": 0,
         "recent": [
+          {
+            "report_date": "2026-12-22",
+            "pick": "Over 6.5",
+            "sport": "NHL",
+            "odds": -140,
+            "breakeven": 0.583,
+            "outcome": "W",
+            "units": 1.0,
+            "risk_units": 5.0,
+            "pl_units": 3.57,
+            "flat_pl_units": 0.71
+          },
           {
             "report_date": "2026-12-21",
             "pick": "Under 234.5",
@@ -130,45 +142,33 @@
             "risk_units": 4.0,
             "pl_units": 4.4,
             "flat_pl_units": 1.1
-          },
-          {
-            "report_date": "2026-12-10",
-            "pick": "Montreal Canadiens -1.5",
-            "sport": "NHL",
-            "odds": 148,
-            "breakeven": 0.403,
-            "outcome": "L",
-            "units": 1.0,
-            "risk_units": 3.0,
-            "pl_units": -3.0,
-            "flat_pl_units": -1.0
           }
         ],
         "l10": {
           "n": 10,
-          "wins": 3,
-          "losses": 7,
+          "wins": 4,
+          "losses": 6,
           "pushes": 0,
           "priced": 10,
-          "units": -8.66,
-          "flat_units": -4.7,
-          "needs": 0.533,
-          "won_rate": 0.3,
-          "expected_wins": 5.33,
-          "vs_price": -2.33
+          "units": -2.09,
+          "flat_units": -2.99,
+          "needs": 0.551,
+          "won_rate": 0.4,
+          "expected_wins": 5.51,
+          "vs_price": -1.51
         },
         "banked": "Elite",
         "next_milestone": {
           "at": 3,
           "label": "Survived",
-          "to_go": 3
+          "to_go": 2
         },
         "missed_days": 21,
         "journal": {}
       },
-      "note": "run ended \u2014 back to zero, and everyone starts there",
-      "milestone_text": "Elite banked",
-      "l10_text": "L10 3-7 \u00b7 -8.66u (flat -4.70u) \u00b7 needed 53% won 30% \u00b7 -2.3 wins vs price \u00b7 21 days missed",
+      "note": "1 up, building again",
+      "milestone_text": "Elite banked \u00b7 7 to a new best",
+      "l10_text": "L10 4-6 \u00b7 -2.09u (flat -2.99u) \u00b7 needed 55% won 40% \u00b7 -1.5 wins vs price \u00b7 21 days missed",
       "pick": {
         "pick": "Over 6.5",
         "game": "San Jose Sharks @ Seattle Kraken",
@@ -180,12 +180,12 @@
         "line_pending": false,
         "units": 1,
         "base_units": 1.0,
-        "ramp_units": 4.0,
-        "risk_units": 5.0,
-        "potential_profit_units": 3.5714,
-        "potential_return_units": 8.5714,
+        "ramp_units": 0.0,
+        "risk_units": 1.0,
+        "potential_profit_units": 0.7143,
+        "potential_return_units": 1.7143,
         "start_utc": "2026-12-23T02:40:00+00:00",
-        "result": null
+        "result": "W"
       }
     },
     {
@@ -193,19 +193,31 @@
       "source": "human:shark",
       "record": {
         "wins": 76,
-        "losses": 66,
+        "losses": 67,
         "pushes": 2,
         "current": 0,
         "longest": 5,
         "alive": false,
-        "pl_units": -27.82,
-        "pl_priced": 139,
-        "pl_settled": 144,
-        "pl_flat_units": -13.93,
+        "pl_units": -29.82,
+        "pl_priced": 140,
+        "pl_settled": 145,
+        "pl_flat_units": -14.93,
         "next_wager_from_base": null,
-        "ramp_units": 1.0,
-        "loss_run": 1,
+        "ramp_units": 2.0,
+        "loss_run": 2,
         "recent": [
+          {
+            "report_date": "2026-12-22",
+            "pick": "Oklahoma City Thunder -1.5",
+            "sport": "NBA",
+            "odds": -110,
+            "breakeven": 0.524,
+            "outcome": "L",
+            "units": 1.0,
+            "risk_units": 2.0,
+            "pl_units": -2.0,
+            "flat_pl_units": -1.0
+          },
           {
             "report_date": "2026-12-21",
             "pick": "Los Angeles Lakers ML (1H)",
@@ -313,32 +325,20 @@
             "risk_units": 1.0,
             "pl_units": -1.0,
             "flat_pl_units": -1.0
-          },
-          {
-            "report_date": "2026-12-11",
-            "pick": "Carolina Hurricanes ML",
-            "sport": "NHL",
-            "odds": -425,
-            "breakeven": 0.81,
-            "outcome": "W",
-            "units": 1.0,
-            "risk_units": 1.0,
-            "pl_units": 0.24,
-            "flat_pl_units": 0.24
           }
         ],
         "l10": {
           "n": 10,
-          "wins": 6,
-          "losses": 3,
+          "wins": 5,
+          "losses": 4,
           "pushes": 1,
           "priced": 9,
-          "units": 2.95,
-          "flat_units": 1.67,
-          "needs": 0.567,
-          "won_rate": 0.667,
-          "expected_wins": 5.1,
-          "vs_price": 0.9
+          "units": 0.71,
+          "flat_units": 0.43,
+          "needs": 0.535,
+          "won_rate": 0.556,
+          "expected_wins": 4.82,
+          "vs_price": 0.18
         },
         "banked": "Contender",
         "next_milestone": {
@@ -351,7 +351,7 @@
       },
       "note": "run ended \u2014 back to zero, and everyone starts there",
       "milestone_text": "Contender banked",
-      "l10_text": "L10 6-3-1 \u00b7 +2.95u (flat +1.67u) \u00b7 needed 57% won 67% \u00b7 +0.9 wins vs price \u00b7 14 days missed",
+      "l10_text": "L10 5-4-1 \u00b7 +0.71u (flat +0.43u) \u00b7 needed 54% won 56% \u00b7 +0.2 wins vs price \u00b7 14 days missed",
       "pick": {
         "pick": "Oklahoma City Thunder -1.5",
         "game": "Detroit Pistons @ Oklahoma City Thunder",
@@ -363,12 +363,12 @@
         "line_pending": false,
         "units": 1,
         "base_units": 1.0,
-        "ramp_units": 1.0,
-        "risk_units": 2.0,
-        "potential_profit_units": 1.8182,
-        "potential_return_units": 3.8182,
+        "ramp_units": 2.0,
+        "risk_units": 3.0,
+        "potential_profit_units": 2.7273,
+        "potential_return_units": 5.7273,
         "start_utc": "2026-12-23T01:00:00+00:00",
-        "result": null
+        "result": "L"
       }
     }
   ]
