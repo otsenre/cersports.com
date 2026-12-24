@@ -1,11 +1,11 @@
 {
   "fee_share": 0.03,
   "card": {
-    "units_per_day": 5.475,
-    "picks_per_day": 5.23,
+    "units_per_day": 5.45,
+    "picks_per_day": 5.21,
     "mean_units": 1.05,
     "lookback_days": 90,
-    "through": "2026-12-22"
+    "through": "2026-12-23"
   },
   "tiers": [
     {
@@ -21,7 +21,7 @@
       "name": "Week Pass",
       "price_usd": 300,
       "window_days": 7,
-      "units_served": 38.3,
+      "units_served": 38.1,
       "built_for_unit_usd": 275
     },
     {
@@ -29,7 +29,7 @@
       "name": "Monthly",
       "price_usd": 700,
       "window_days": 30,
-      "units_served": 164.2,
+      "units_served": 163.5,
       "built_for_unit_usd": 150
     },
     {
@@ -37,10 +37,10 @@
       "name": "The Seat",
       "price_usd": 5000,
       "window_days": 365,
-      "units_served": 1998.4,
+      "units_served": 1989.2,
       "built_for_unit_usd": 100
     }
   ],
   "nfl_season": null,
-  "generated_at": "2026-12-23T14:15:05+00:00"
+  "generated_at": "2026-12-24T14:15:10+00:00"
 }
