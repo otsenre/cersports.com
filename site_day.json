@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T17:09:27.567104+00:00",
-  "run_date": "2026-12-24",
-  "as_of": "2026-12-23",
+  "generated_at": "2026-12-25T16:06:22.680446+00:00",
+  "run_date": "2026-12-25",
+  "as_of": "2026-12-24",
   "anchor": "2026-03-20",
   "bankroll_units": 100.0,
   "schedule": {
@@ -11,15 +11,15 @@
     "timezone_label": "AM PT"
   },
   "fire": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "this_run": {
-      "fire_utc": "2026-12-24T08:04:48-08:00",
-      "fire_pt": "2026-12-24 08:04 PST"
+      "fire_utc": null,
+      "fire_pt": null
     },
     "prior_run": {
-      "date": "2026-12-23",
-      "fire_utc": "2026-12-23T08:13:17-08:00",
-      "fire_pt": "2026-12-23 08:13 PST"
+      "date": "2026-12-24",
+      "fire_utc": "2026-12-24T08:04:48-08:00",
+      "fire_pt": "2026-12-24 08:04 PST"
     }
   },
   "scorecard": {
@@ -149,7 +149,7 @@
           "rule_note": "spans 4 selection rules (changed 2026-08-10, 2026-08-25, 2026-08-29)"
         }
       ],
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "since": "2026-03-20",
       "small_sample": false,
       "unresolved": 0,
@@ -236,7 +236,7 @@
         "window": 30,
         "first": "2026-06-17",
         "last": "2026-12-23",
-        "generated_utc": "2026-12-24T17:03:42+00:00"
+        "generated_utc": "2026-12-24T17:14:11+00:00"
       }
     },
     "paid": {
@@ -485,7 +485,7 @@
           "vs_ndx": 0.09
         }
       ],
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "since": "2026-08-03",
       "small_sample": false,
       "unresolved": 16,
@@ -611,7 +611,7 @@
           "vs_ndx": -34.52
         }
       ],
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "since": "2026-03-18",
       "small_sample": false,
       "unresolved": 0,
@@ -635,8 +635,8 @@
           "voided": 0,
           "unsettled": 0,
           "n": 10,
-          "start": "2026-12-14",
-          "end": "2026-12-23",
+          "start": "2026-12-15",
+          "end": "2026-12-24",
           "units_pl": -14.0,
           "roi_pct": -70.0,
           "bankroll_units": 100,
@@ -647,12 +647,12 @@
           "band_n": 10,
           "vs_all_time": "below",
           "bankroll_return_pct": -14.0,
-          "spx_return_pct": 4.42,
-          "vs_spx": -18.42,
-          "dji_return_pct": 2.27,
-          "vs_dji": -16.27,
-          "ndx_return_pct": 6.11,
-          "vs_ndx": -20.11
+          "spx_return_pct": 6.39,
+          "vs_spx": -20.39,
+          "dji_return_pct": 4.21,
+          "vs_dji": -18.21,
+          "ndx_return_pct": 8.06,
+          "vs_ndx": -22.06
         },
         {
           "label": "L25",
@@ -663,8 +663,8 @@
           "voided": 0,
           "unsettled": 0,
           "n": 25,
-          "start": "2026-11-28",
-          "end": "2026-12-23",
+          "start": "2026-11-29",
+          "end": "2026-12-24",
           "units_pl": -27.0,
           "roi_pct": -54.0,
           "bankroll_units": 100,
@@ -675,12 +675,12 @@
           "band_n": 25,
           "vs_all_time": "below",
           "bankroll_return_pct": -27.0,
-          "spx_return_pct": 1.11,
-          "vs_spx": -28.11,
-          "dji_return_pct": -1.32,
-          "vs_dji": -25.68,
-          "ndx_return_pct": 3.73,
-          "vs_ndx": -30.73
+          "spx_return_pct": 1.83,
+          "vs_spx": -28.83,
+          "dji_return_pct": -0.46,
+          "vs_dji": -26.54,
+          "ndx_return_pct": 4.38,
+          "vs_ndx": -31.38
         },
         {
           "label": "L50",
@@ -691,8 +691,8 @@
           "voided": 0,
           "unsettled": 0,
           "n": 51,
-          "start": "2026-11-01",
-          "end": "2026-12-23",
+          "start": "2026-11-02",
+          "end": "2026-12-24",
           "units_pl": -37.0,
           "roi_pct": -37.0,
           "bankroll_units": 100,
@@ -703,47 +703,47 @@
           "band_n": 50,
           "vs_all_time": "above",
           "bankroll_return_pct": -37.0,
-          "spx_return_pct": -2.66,
-          "vs_spx": -34.34,
-          "dji_return_pct": -3.21,
-          "vs_dji": -33.79,
-          "ndx_return_pct": -1.6,
-          "vs_ndx": -35.4
+          "spx_return_pct": -1.97,
+          "vs_spx": -35.03,
+          "dji_return_pct": -2.38,
+          "vs_dji": -34.62,
+          "ndx_return_pct": -0.98,
+          "vs_ndx": -36.02
         },
         {
           "label": "ALL-TIME",
-          "record": "52-142-2P",
+          "record": "52-143-2P",
           "wins": 52,
-          "losses": 142,
+          "losses": 143,
           "pushes": 2,
           "voided": 0,
           "unsettled": 20,
-          "n": 196,
+          "n": 197,
           "start": "2026-03-28",
-          "end": "2026-12-23",
-          "units_pl": -157.0,
-          "roi_pct": -40.46,
+          "end": "2026-12-24",
+          "units_pl": -159.0,
+          "roi_pct": -40.77,
           "bankroll_units": 100,
-          "rows": 216,
-          "win_pct": 26.8,
+          "rows": 217,
+          "win_pct": 26.7,
           "unpriced": 20,
           "band_full": true,
-          "bankroll_return_pct": -157.0,
-          "spx_return_pct": 15.85,
-          "vs_spx": -172.85,
-          "dji_return_pct": 10.94,
-          "vs_dji": -167.94,
-          "ndx_return_pct": 19.48,
-          "vs_ndx": -176.48
+          "bankroll_return_pct": -159.0,
+          "spx_return_pct": 16.68,
+          "vs_spx": -175.68,
+          "dji_return_pct": 11.89,
+          "vs_dji": -170.89,
+          "ndx_return_pct": 20.23,
+          "vs_ndx": -179.23
         }
       ],
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "since": "2026-03-28",
       "small_sample": false,
       "unresolved": 20,
       "unresolved_swing": 31.0,
       "streak": "",
-      "settled_total": 196,
+      "settled_total": 197,
       "empty": false,
       "label": "PrizePicks Power Play card",
       "blurb": "retired daily 2-Pick + 3-Pick Power Play card",
@@ -863,7 +863,7 @@
           "vs_ndx": -21.19
         }
       ],
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "since": "2026-08-07",
       "small_sample": false,
       "unresolved": 7,
@@ -989,7 +989,7 @@
           "vs_ndx": -27.81
         }
       ],
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "since": "2026-09-11",
       "small_sample": false,
       "unresolved": 0,
@@ -9028,8 +9028,8 @@
     ]
   },
   "process": {
-    "events_evaluated": 3,
-    "market_offerings": 198,
+    "events_evaluated": 8,
+    "market_offerings": 1486,
     "sports": [
       "ATP",
       "CFL",
@@ -9045,13 +9045,15 @@
       "WNBA",
       "WTA"
     ],
-    "card_picks": 0,
-    "card_sports": []
+    "card_picks": 3,
+    "card_sports": [
+      "NBA"
+    ]
   },
-  "pickers_contributing": 10,
+  "pickers_contributing": 22,
   "morning_state": {
-    "free_pick_site_published_at_utc": "2026-12-24T08:04:48-08:00",
-    "free_pick_release_state": "none",
+    "free_pick_site_published_at_utc": null,
+    "free_pick_release_state": "staged",
     "free_pick_release_at_utc": null,
     "free_pick_published_at_utc": null
   },
@@ -9059,74 +9061,34 @@
     "state": "pending"
   },
   "recap": {
-    "recap_date": "2026-12-23",
-    "run_date": "2026-12-24",
-    "generated_at_utc": "2026-12-24T17:09:58+00:00",
-    "final": true,
+    "recap_date": "2026-12-24",
+    "run_date": "2026-12-25",
+    "generated_at_utc": "2026-12-25T16:08:18+00:00",
+    "final": false,
     "card": {
-      "n": 3,
-      "wins": 2,
-      "losses": 1,
-      "pushes": 0,
-      "voids": 0,
-      "open": 0,
-      "units": 0.63,
-      "record": "2-1",
-      "final": true,
-      "picks": [
-        {
-          "sport": "NBA",
-          "game": "Oklahoma City Thunder @ New Orleans Pelicans",
-          "pick": "Oklahoma City Thunder +1.0",
-          "odds": -110.0,
-          "units": 1.0,
-          "result": "W",
-          "profit_units": 0.9091
-        },
-        {
-          "sport": "NBA",
-          "game": "Chicago Bulls @ Miami Heat",
-          "pick": "Miami Heat -8.5",
-          "odds": -112.0,
-          "units": 1.0,
-          "result": "L",
-          "profit_units": -1.0
-        },
-        {
-          "sport": "NBA",
-          "game": "Utah Jazz @ New York Knicks",
-          "pick": "Utah Jazz +6.5",
-          "odds": -104.0,
-          "units": 0.75,
-          "result": "W",
-          "profit_units": 0.7212
-        }
-      ],
-      "sports": [
-        "NBA"
-      ]
-    },
-    "free_pick": {
-      "n": 1,
-      "wins": 1,
+      "n": 0,
+      "wins": 0,
       "losses": 0,
       "pushes": 0,
       "voids": 0,
       "open": 0,
-      "units": 0.91,
-      "record": "1-0",
-      "final": true,
-      "picks": [
-        {
-          "sport": "NBA",
-          "game": "Oklahoma City Thunder @ New Orleans Pelicans",
-          "pick": "Oklahoma City Thunder +1.0",
-          "odds": -110.0,
-          "units": 1.0,
-          "result": "W",
-          "profit_units": 0.9091
-        }
-      ]
+      "units": 0,
+      "record": "0-0",
+      "final": false,
+      "picks": [],
+      "sports": []
+    },
+    "free_pick": {
+      "n": 0,
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "voids": 0,
+      "open": 0,
+      "units": 0,
+      "record": "0-0",
+      "final": false,
+      "picks": []
     },
     "products": [
       {
@@ -9135,15 +9097,15 @@
         "in_development": false,
         "totals_only": false,
         "day": {
-          "n": 1,
-          "wins": 1,
+          "n": 0,
+          "wins": 0,
           "losses": 0,
           "pushes": 0,
           "voids": 0,
           "open": 0,
-          "units": 0.91,
-          "record": "1-0",
-          "final": true
+          "units": 0,
+          "record": "0-0",
+          "final": false
         },
         "bands": {
           "L25": {
@@ -9162,15 +9124,15 @@
         "in_development": false,
         "totals_only": false,
         "day": {
-          "n": 3,
-          "wins": 2,
-          "losses": 1,
+          "n": 0,
+          "wins": 0,
+          "losses": 0,
           "pushes": 0,
           "voids": 0,
           "open": 0,
-          "units": 0.63,
-          "record": "2-1",
-          "final": true
+          "units": 0,
+          "record": "0-0",
+          "final": false
         },
         "bands": {
           "L25": {
@@ -9216,15 +9178,15 @@
         "in_development": true,
         "totals_only": false,
         "day": {
-          "n": 1,
-          "wins": 1,
+          "n": 0,
+          "wins": 0,
           "losses": 0,
           "pushes": 0,
           "voids": 0,
           "open": 0,
-          "units": 0.35,
-          "record": "1-0",
-          "final": true
+          "units": 0,
+          "record": "0-0",
+          "final": false
         },
         "bands": {
           "L25": {
@@ -9235,24 +9197,7 @@
             "record": "124-121",
             "units": -18.9
           }
-        },
-        "components": [
-          {
-            "label": "Straight",
-            "result": "W",
-            "units": 0.75
-          },
-          {
-            "label": "2-leg",
-            "result": "L",
-            "units": -0.25
-          },
-          {
-            "label": "3-leg",
-            "result": "L",
-            "units": -0.15
-          }
-        ]
+        }
       },
       {
         "key": "prizepicks",
@@ -9276,8 +9221,8 @@
             "units": -27.0
           },
           "ALL-TIME": {
-            "record": "52-142-2P",
-            "units": -157.0
+            "record": "52-143-2P",
+            "units": -159.0
           }
         }
       },
@@ -9314,6 +9259,72 @@
         "in_development": false,
         "totals_only": false,
         "day": {
+          "n": 3,
+          "wins": 2,
+          "losses": 1,
+          "pushes": 0,
+          "voids": 0,
+          "open": 0,
+          "units": -0.14,
+          "record": "2-1",
+          "final": true
+        },
+        "bands": {
+          "L25": {
+            "record": "8-17",
+            "units": -6.82
+          },
+          "ALL-TIME": {
+            "record": "369-297-9P",
+            "units": -10.99
+          }
+        },
+        "market_bands": [
+          {
+            "label": "ML",
+            "record": "145-78-2P",
+            "units": -5.08,
+            "settled": 225
+          },
+          {
+            "label": "ATS",
+            "record": "104-115-6P",
+            "units": -9.44,
+            "settled": 225
+          },
+          {
+            "label": "Totals",
+            "record": "120-104-1P",
+            "units": 3.54,
+            "settled": 225
+          }
+        ],
+        "context": {
+          "week": "W16",
+          "games": [
+            "Houston Texans @ Philadelphia Eagles"
+          ],
+          "legs_day": 3,
+          "legs_week": 48,
+          "week_to_date": {
+            "n": 3,
+            "wins": 2,
+            "losses": 1,
+            "pushes": 0,
+            "voids": 0,
+            "open": 0,
+            "units": -0.14,
+            "record": "2-1",
+            "final": true
+          }
+        }
+      },
+      {
+        "key": "pull",
+        "label": "Pull the Handle v2",
+        "in_development": true,
+        "totals_only": true,
+        "day": {
           "n": 0,
           "wins": 0,
           "losses": 0,
@@ -9323,53 +9334,6 @@
           "units": 0,
           "record": "0-0",
           "final": false
-        },
-        "bands": {
-          "L25": {
-            "record": "7-18",
-            "units": -7.2
-          },
-          "ALL-TIME": {
-            "record": "367-296-9P",
-            "units": -10.85
-          }
-        },
-        "market_bands": [
-          {
-            "label": "ML",
-            "record": "144-78-2P",
-            "units": -5.24,
-            "settled": 224
-          },
-          {
-            "label": "ATS",
-            "record": "104-114-6P",
-            "units": -8.69,
-            "settled": 224
-          },
-          {
-            "label": "Totals",
-            "record": "119-104-1P",
-            "units": 3.08,
-            "settled": 224
-          }
-        ]
-      },
-      {
-        "key": "pull",
-        "label": "Pull the Handle v2",
-        "in_development": true,
-        "totals_only": true,
-        "day": {
-          "n": 5,
-          "wins": 0,
-          "losses": 5,
-          "pushes": 0,
-          "voids": 0,
-          "open": 0,
-          "units": -1.35,
-          "record": "0-5",
-          "final": true
         },
         "bands": {
           "L25": {
@@ -9404,29 +9368,27 @@
   },
   "status": {
     "contract": 1,
-    "date": "2026-12-24",
-    "stage": "no_play",
-    "line": "No play today \u00b7 None of the sports we put on the daily card play today. Today's games are College Football and NFL, which we track but don't put on the daily card \u00b7 yesterday's results below \u00b7 back tomorrow \u00b7 \u26c8 Weather on 3 games",
+    "date": "2026-12-25",
+    "stage": "paid_card_review",
+    "line": "Today's Paid Card is in review. \u00b7 \u26c8 Weather: New England Patriots @ New York Jets",
     "parts": [
-      "No play today",
-      "None of the sports we put on the daily card play today. Today's games are College Football and NFL, which we track but don't put on the daily card",
-      "yesterday's results below \u00b7 back tomorrow",
-      "\u26c8 Weather on 3 games"
+      "Today's Paid Card is in review.",
+      "\u26c8 Weather: New England Patriots @ New York Jets"
     ],
     "expected_by": {
       "label": "9:15 AM PT",
       "hhmm": "09:15",
-      "n": 138,
+      "n": 139,
       "missed_days": 1,
       "earliest": "7:47 AM",
       "latest": "1:01 PM",
-      "basis": "p90 of 138 measured fires"
+      "basis": "p90 of 139 measured fires"
     },
-    "free_pick_live": true,
+    "free_pick_live": false,
     "card_live": false,
-    "paid_card_session_id": "paid_card_session:PAID_CARD_SESSION_V1:2026-12-24",
-    "paid_card_session_state": "RELEASED",
+    "paid_card_session_id": "paid_card_session:PAID_CARD_SESSION_V1:2026-12-25",
+    "paid_card_session_state": "REVIEW",
     "first_leg_time": null,
-    "updated_pt": "9:09 AM PT"
+    "updated_pt": "8:08 AM PT"
   }
 }
