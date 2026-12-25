@@ -9,20 +9,32 @@
       "name": "Shark",
       "source": "human:shark",
       "record": {
-        "wins": 77,
+        "wins": 78,
         "losses": 67,
         "pushes": 2,
-        "current": 1,
+        "current": 2,
         "longest": 5,
         "alive": true,
-        "pl_units": -28.19,
-        "pl_priced": 141,
-        "pl_settled": 146,
-        "pl_flat_units": -14.39,
+        "pl_units": -27.27,
+        "pl_priced": 142,
+        "pl_settled": 147,
+        "pl_flat_units": -13.47,
         "next_wager_from_base": null,
         "ramp_units": 0.0,
         "loss_run": 0,
         "recent": [
+          {
+            "report_date": "2026-12-24",
+            "pick": "Under 35.5",
+            "sport": "NFL",
+            "odds": -108,
+            "breakeven": 0.519,
+            "outcome": "W",
+            "units": 1.0,
+            "risk_units": 1.0,
+            "pl_units": 0.93,
+            "flat_pl_units": 0.93
+          },
           {
             "report_date": "2026-12-23",
             "pick": "Houston Rockets ML (1H)",
@@ -130,18 +142,6 @@
             "risk_units": 1.0,
             "pl_units": -1.0,
             "flat_pl_units": -1.0
-          },
-          {
-            "report_date": "2026-12-13",
-            "pick": "San Francisco 49ers -5.5",
-            "sport": "NFL",
-            "odds": -110,
-            "breakeven": 0.524,
-            "outcome": "W",
-            "units": 1.0,
-            "risk_units": 2.0,
-            "pl_units": 1.82,
-            "flat_pl_units": 0.91
           }
         ],
         "l10": {
@@ -150,9 +150,9 @@
           "losses": 3,
           "pushes": 1,
           "priced": 9,
-          "units": 3.33,
-          "flat_units": 1.97,
-          "needs": 0.549,
+          "units": 2.44,
+          "flat_units": 1.99,
+          "needs": 0.548,
           "won_rate": 0.667,
           "expected_wins": 4.94,
           "vs_price": 1.06
@@ -161,14 +161,14 @@
         "next_milestone": {
           "at": 3,
           "label": "Survived",
-          "to_go": 2
+          "to_go": 1
         },
         "missed_days": 14,
         "journal": {}
       },
-      "note": "1 up, building again",
-      "milestone_text": "Contender banked \u00b7 5 to a new best",
-      "l10_text": "L10 6-3-1 \u00b7 +3.33u (flat +1.97u) \u00b7 needed 55% won 67% \u00b7 +1.1 wins vs price \u00b7 14 days missed",
+      "note": "2 up, building again",
+      "milestone_text": "Contender banked \u00b7 4 to a new best",
+      "l10_text": "L10 6-3-1 \u00b7 +2.44u (flat +1.99u) \u00b7 needed 55% won 67% \u00b7 +1.1 wins vs price \u00b7 14 days missed",
       "pick": {
         "pick": "Under 35.5",
         "game": "Houston Texans @ Philadelphia Eagles",
@@ -185,7 +185,7 @@
         "potential_profit_units": 0.9259,
         "potential_return_units": 1.9259,
         "start_utc": "2026-12-25T01:15:00+00:00",
-        "result": null
+        "result": "W"
       }
     },
     {
@@ -193,19 +193,31 @@
       "source": "human:reaper",
       "record": {
         "wins": 67,
-        "losses": 72,
+        "losses": 73,
         "pushes": 1,
         "current": 0,
         "longest": 7,
         "alive": false,
-        "pl_units": -26.39,
-        "pl_priced": 140,
-        "pl_settled": 140,
-        "pl_flat_units": -12.99,
+        "pl_units": -28.39,
+        "pl_priced": 141,
+        "pl_settled": 141,
+        "pl_flat_units": -13.99,
         "next_wager_from_base": null,
-        "ramp_units": 1.0,
-        "loss_run": 1,
+        "ramp_units": 2.0,
+        "loss_run": 2,
         "recent": [
+          {
+            "report_date": "2026-12-24",
+            "pick": "Houston Texans -6.5",
+            "sport": "NFL",
+            "odds": -114,
+            "breakeven": 0.533,
+            "outcome": "L",
+            "units": 1.0,
+            "risk_units": 2.0,
+            "pl_units": -2.0,
+            "flat_pl_units": -1.0
+          },
           {
             "report_date": "2026-12-23",
             "pick": "Los Angeles Lakers -3.5",
@@ -313,18 +325,6 @@
             "risk_units": 2.0,
             "pl_units": -2.0,
             "flat_pl_units": -1.0
-          },
-          {
-            "report_date": "2026-12-12",
-            "pick": "Under 37.5",
-            "sport": "NCAAF",
-            "odds": -120,
-            "breakeven": 0.545,
-            "outcome": "L",
-            "units": 1.0,
-            "risk_units": 1.0,
-            "pl_units": -1.0,
-            "flat_pl_units": -1.0
           }
         ],
         "l10": {
@@ -333,12 +333,12 @@
           "losses": 7,
           "pushes": 0,
           "priced": 10,
-          "units": -7.49,
+          "units": -8.49,
           "flat_units": -5.09,
-          "needs": 0.556,
+          "needs": 0.554,
           "won_rate": 0.3,
-          "expected_wins": 5.56,
-          "vs_price": -2.56
+          "expected_wins": 5.54,
+          "vs_price": -2.54
         },
         "banked": "Elite",
         "next_milestone": {
@@ -351,7 +351,7 @@
       },
       "note": "run ended \u2014 back to zero, and everyone starts there",
       "milestone_text": "Elite banked",
-      "l10_text": "L10 3-7 \u00b7 -7.49u (flat -5.09u) \u00b7 needed 56% won 30% \u00b7 -2.6 wins vs price \u00b7 21 days missed",
+      "l10_text": "L10 3-7 \u00b7 -8.49u (flat -5.09u) \u00b7 needed 55% won 30% \u00b7 -2.5 wins vs price \u00b7 21 days missed",
       "pick": {
         "pick": "Houston Texans -6.5",
         "game": "Houston Texans @ Philadelphia Eagles",
@@ -363,12 +363,12 @@
         "line_pending": false,
         "units": 1,
         "base_units": 1.0,
-        "ramp_units": 1.0,
-        "risk_units": 2.0,
-        "potential_profit_units": 1.7544,
-        "potential_return_units": 3.7544,
+        "ramp_units": 2.0,
+        "risk_units": 3.0,
+        "potential_profit_units": 2.6316,
+        "potential_return_units": 5.6316,
         "start_utc": "2026-12-25T01:15:00+00:00",
-        "result": null
+        "result": "L"
       }
     }
   ]
