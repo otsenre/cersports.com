@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-27",
+    "source_sport": "NBA",
+    "game": "Portland Trail Blazers @ Detroit Pistons",
+    "pick": "Portland Trail Blazers +3.5",
+    "pick_display": "Portland Trail Blazers +3.5",
+    "bet_type": "ATS",
+    "line": 3.5,
+    "price": -110.0,
+    "handicap": null,
+    "ccr": 5.0,
+    "ccr_avg": 5.0,
+    "tier": "",
+    "edge": 0,
+    "units": 0.75,
+    "result": null,
+    "profit_units": null,
+    "odds_origin": "free_pick_receipt",
+    "hash_id": "0801d95c7e24ef99a6831cec2198d3a23e58c6b9bb6d263f083003d8383dfa44"
+  },
+  {
     "date": "2026-12-26",
     "source_sport": "NBA",
     "game": "Indiana Pacers @ Utah Jazz",
