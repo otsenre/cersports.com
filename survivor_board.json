@@ -192,20 +192,32 @@
       "name": "Reaper",
       "source": "human:reaper",
       "record": {
-        "wins": 69,
+        "wins": 70,
         "losses": 73,
         "pushes": 1,
-        "current": 2,
+        "current": 3,
         "longest": 7,
         "alive": true,
-        "pl_units": -24.07,
-        "pl_priced": 143,
-        "pl_settled": 143,
-        "pl_flat_units": -11.32,
+        "pl_units": -23.23,
+        "pl_priced": 144,
+        "pl_settled": 144,
+        "pl_flat_units": -10.48,
         "next_wager_from_base": null,
         "ramp_units": 0.0,
         "loss_run": 0,
         "recent": [
+          {
+            "report_date": "2026-12-27",
+            "pick": "Jacksonville Jaguars -3",
+            "sport": "NFL",
+            "odds": -120,
+            "breakeven": 0.545,
+            "outcome": "W",
+            "units": 1.0,
+            "risk_units": 1.0,
+            "pl_units": 0.83,
+            "flat_pl_units": 0.83
+          },
           {
             "report_date": "2026-12-26",
             "pick": "Boston Bruins -1.5",
@@ -313,18 +325,6 @@
             "risk_units": 1.0,
             "pl_units": -1.0,
             "flat_pl_units": -1.0
-          },
-          {
-            "report_date": "2026-12-15",
-            "pick": "Siena Saints ML",
-            "sport": "NCAAB",
-            "odds": -300,
-            "breakeven": 0.75,
-            "outcome": "W",
-            "units": 1.0,
-            "risk_units": 1.0,
-            "pl_units": 0.33,
-            "flat_pl_units": 0.33
           }
         ],
         "l10": {
@@ -333,25 +333,25 @@
           "losses": 6,
           "pushes": 0,
           "priced": 10,
-          "units": -4.77,
-          "flat_units": -2.28,
-          "needs": 0.539,
+          "units": -4.27,
+          "flat_units": -1.78,
+          "needs": 0.518,
           "won_rate": 0.4,
-          "expected_wins": 5.39,
-          "vs_price": -1.39
+          "expected_wins": 5.18,
+          "vs_price": -1.18
         },
         "banked": "Elite",
         "next_milestone": {
-          "at": 3,
-          "label": "Survived",
-          "to_go": 1
+          "at": 5,
+          "label": "Contender",
+          "to_go": 2
         },
         "missed_days": 21,
         "journal": {}
       },
-      "note": "2 up, building again",
-      "milestone_text": "Elite banked \u00b7 6 to a new best",
-      "l10_text": "L10 4-6 \u00b7 -4.77u (flat -2.28u) \u00b7 needed 54% won 40% \u00b7 -1.4 wins vs price \u00b7 21 days missed",
+      "note": "3 straight, best is 7",
+      "milestone_text": "Elite banked \u00b7 5 to a new best",
+      "l10_text": "L10 4-6 \u00b7 -4.27u (flat -1.78u) \u00b7 needed 52% won 40% \u00b7 -1.2 wins vs price \u00b7 21 days missed",
       "pick": {
         "pick": "Jacksonville Jaguars -3",
         "game": "Jacksonville Jaguars @ Dallas Cowboys",
@@ -368,7 +368,7 @@
         "potential_profit_units": 0.8333,
         "potential_return_units": 1.8333,
         "start_utc": "2026-12-28T01:20:00+00:00",
-        "result": null
+        "result": "W"
       }
     }
   ]
