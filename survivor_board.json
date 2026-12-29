@@ -1,8 +1,8 @@
 {
-  "day": "2026-12-28",
-  "deadline_utc": "2026-12-28T23:15:00+00:00",
+  "day": "2026-12-29",
+  "deadline_utc": "2026-12-30T01:30:00+00:00",
   "deadline_reason": "120 minutes before the earliest Streak game",
-  "earliest_start_utc": "2026-12-29T01:15:00+00:00",
+  "earliest_start_utc": "2026-12-30T03:30:00+00:00",
   "submitted_count": 1,
   "entries": [
     {
@@ -163,12 +163,12 @@
           "label": "Contender",
           "to_go": 1
         },
-        "missed_days": 14,
+        "missed_days": 15,
         "journal": {}
       },
       "note": "4 straight, best is 5",
       "milestone_text": "Contender banked \u00b7 2 to a new best",
-      "l10_text": "L10 6-2-2 \u00b7 +3.10u (flat +3.02u) \u00b7 needed 55% won 75% \u00b7 +1.6 wins vs price \u00b7 14 days missed",
+      "l10_text": "L10 6-2-2 \u00b7 +3.10u (flat +3.02u) \u00b7 needed 55% won 75% \u00b7 +1.6 wins vs price \u00b7 15 days missed",
       "pick": null
     },
     {
@@ -336,22 +336,22 @@
       "milestone_text": "Elite banked \u00b7 5 to a new best",
       "l10_text": "L10 4-5-1 \u00b7 -3.27u (flat -0.78u) \u00b7 needed 52% won 44% \u00b7 -0.7 wins vs price \u00b7 21 days missed",
       "pick": {
-        "pick": "New York Giants +7",
-        "game": "New York Giants @ Detroit Lions",
-        "sport": "NFL",
-        "odds": -115,
-        "line": 7.0,
-        "detail_text": "1u \u00b7 needs 53.5%",
-        "breakeven": 0.5349,
+        "pick": "Los Angeles Lakers +2.5",
+        "game": "Houston Rockets @ Los Angeles Lakers",
+        "sport": "NBA",
+        "odds": -108,
+        "line": 2.5,
+        "detail_text": "1u \u00b7 needs 51.9%",
+        "breakeven": 0.5192,
         "line_pending": false,
         "units": 1,
         "base_units": 1.0,
         "ramp_units": 0.0,
         "risk_units": 1.0,
-        "potential_profit_units": 0.8696,
-        "potential_return_units": 1.8696,
-        "start_utc": "2026-12-29T01:15:00+00:00",
-        "result": "P"
+        "potential_profit_units": 0.9259,
+        "potential_return_units": 1.9259,
+        "start_utc": "2026-12-30T03:30:00+00:00",
+        "result": null
       }
     }
   ]
