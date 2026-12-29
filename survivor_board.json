@@ -177,18 +177,30 @@
       "record": {
         "wins": 70,
         "losses": 73,
-        "pushes": 1,
+        "pushes": 2,
         "current": 3,
         "longest": 7,
         "alive": true,
         "pl_units": -23.23,
-        "pl_priced": 144,
-        "pl_settled": 144,
+        "pl_priced": 145,
+        "pl_settled": 145,
         "pl_flat_units": -10.48,
         "next_wager_from_base": null,
         "ramp_units": 0.0,
         "loss_run": 0,
         "recent": [
+          {
+            "report_date": "2026-12-28",
+            "pick": "New York Giants +7",
+            "sport": "NFL",
+            "odds": -115,
+            "breakeven": 0.535,
+            "outcome": "P",
+            "units": 1.0,
+            "risk_units": 1.0,
+            "pl_units": 0.0,
+            "flat_pl_units": 0.0
+          },
           {
             "report_date": "2026-12-27",
             "pick": "Jacksonville Jaguars -3",
@@ -296,32 +308,20 @@
             "risk_units": 2.0,
             "pl_units": -2.0,
             "flat_pl_units": -1.0
-          },
-          {
-            "report_date": "2026-12-16",
-            "pick": "Boston Celtics -7.5 (1H)",
-            "sport": "NBA",
-            "odds": -105,
-            "breakeven": 0.512,
-            "outcome": "L",
-            "units": 1.0,
-            "risk_units": 1.0,
-            "pl_units": -1.0,
-            "flat_pl_units": -1.0
           }
         ],
         "l10": {
           "n": 10,
           "wins": 4,
-          "losses": 6,
-          "pushes": 0,
-          "priced": 10,
-          "units": -4.27,
-          "flat_units": -1.78,
-          "needs": 0.518,
-          "won_rate": 0.4,
-          "expected_wins": 5.18,
-          "vs_price": -1.18
+          "losses": 5,
+          "pushes": 1,
+          "priced": 9,
+          "units": -3.27,
+          "flat_units": -0.78,
+          "needs": 0.519,
+          "won_rate": 0.444,
+          "expected_wins": 4.67,
+          "vs_price": -0.67
         },
         "banked": "Elite",
         "next_milestone": {
@@ -334,7 +334,7 @@
       },
       "note": "3 straight, best is 7",
       "milestone_text": "Elite banked \u00b7 5 to a new best",
-      "l10_text": "L10 4-6 \u00b7 -4.27u (flat -1.78u) \u00b7 needed 52% won 40% \u00b7 -1.2 wins vs price \u00b7 21 days missed",
+      "l10_text": "L10 4-5-1 \u00b7 -3.27u (flat -0.78u) \u00b7 needed 52% won 44% \u00b7 -0.7 wins vs price \u00b7 21 days missed",
       "pick": {
         "pick": "New York Giants +7",
         "game": "New York Giants @ Detroit Lions",
@@ -351,7 +351,7 @@
         "potential_profit_units": 0.8696,
         "potential_return_units": 1.8696,
         "start_utc": "2026-12-29T01:15:00+00:00",
-        "result": null
+        "result": "P"
       }
     }
   ]
