@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-29",
+    "source_sport": "NBA",
+    "game": "LA Clippers @ Indiana Pacers",
+    "pick": "Indiana Pacers -6.5",
+    "pick_display": "Indiana Pacers -6.5",
+    "bet_type": "ATS",
+    "line": -6.5,
+    "price": -117.0,
+    "handicap": null,
+    "ccr": 6.5,
+    "ccr_avg": 6.5,
+    "tier": "",
+    "edge": 0,
+    "units": 0.75,
+    "result": null,
+    "profit_units": null,
+    "odds_origin": "free_pick_receipt",
+    "hash_id": "b65cc379588a8bc3726e41e09d84ea1818492c60fc12b479acb5d856595c621f"
+  },
+  {
     "date": "2026-12-28",
     "source_sport": "NBA",
     "game": "Minnesota Timberwolves @ Denver Nuggets",

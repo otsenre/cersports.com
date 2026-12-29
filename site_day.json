@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:45:17.404466+00:00",
+  "generated_at": "2026-12-29T16:48:37.159454+00:00",
   "run_date": "2026-12-29",
   "as_of": "2026-12-28",
   "anchor": "2026-03-20",
@@ -1685,12 +1685,12 @@
         "pushes": 0,
         "voided": 6,
         "settled": 225,
-        "pending": 0,
+        "pending": 1,
         "net_units": -8.44,
         "roi_pct": -3.69,
         "roi_lcb95": -13.77,
         "start": "2026-05-06",
-        "end": "2026-12-28",
+        "end": "2026-12-29",
         "small_sample": false,
         "picker": "The Closer",
         "ranked": true,
@@ -2165,12 +2165,12 @@
             "pushes": 0,
             "voided": 0,
             "settled": 23,
-            "pending": 0,
+            "pending": 1,
             "net_units": -6.94,
             "roi_pct": -30.84,
             "roi_lcb95": -64.29,
             "start": "2026-05-06",
-            "end": "2026-12-28",
+            "end": "2026-12-29",
             "small_sample": true,
             "lane": "NBA",
             "ranked": false,
@@ -2182,12 +2182,12 @@
                 "pushes": 0,
                 "voided": 0,
                 "settled": 19,
-                "pending": 0,
+                "pending": 1,
                 "net_units": -7.25,
                 "roi_pct": -38.66,
                 "roi_lcb95": -69.63,
                 "start": "2026-05-06",
-                "end": "2026-12-28",
+                "end": "2026-12-29",
                 "small_sample": true,
                 "market": "SPREAD",
                 "ranked": false
@@ -9054,7 +9054,7 @@
   "pickers_contributing": 21,
   "morning_state": {
     "free_pick_site_published_at_utc": "2026-12-29T06:24:08-08:00",
-    "free_pick_release_state": "staged",
+    "free_pick_release_state": "released",
     "free_pick_release_at_utc": null,
     "free_pick_published_at_utc": null
   },
@@ -9075,7 +9075,7 @@
   "recap": {
     "recap_date": "2026-12-28",
     "run_date": "2026-12-29",
-    "generated_at_utc": "2026-12-29T16:46:48+00:00",
+    "generated_at_utc": "2026-12-29T16:49:28+00:00",
     "final": true,
     "card": {
       "n": 5,
@@ -9495,6 +9495,6 @@
     "paid_card_session_id": "paid_card_session:PAID_CARD_SESSION_V1:2026-12-29",
     "paid_card_session_state": "RELEASED",
     "first_leg_time": "4:00 PM PT",
-    "updated_pt": "8:46 AM PT"
+    "updated_pt": "8:49 AM PT"
   }
 }
