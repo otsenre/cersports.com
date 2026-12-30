@@ -9,20 +9,32 @@
       "name": "Reaper",
       "source": "human:reaper",
       "record": {
-        "wins": 70,
+        "wins": 71,
         "losses": 73,
         "pushes": 2,
-        "current": 3,
+        "current": 4,
         "longest": 7,
         "alive": true,
-        "pl_units": -23.23,
-        "pl_priced": 145,
-        "pl_settled": 145,
-        "pl_flat_units": -10.48,
+        "pl_units": -22.31,
+        "pl_priced": 146,
+        "pl_settled": 146,
+        "pl_flat_units": -9.56,
         "next_wager_from_base": null,
         "ramp_units": 0.0,
         "loss_run": 0,
         "recent": [
+          {
+            "report_date": "2026-12-29",
+            "pick": "Los Angeles Lakers +2.5",
+            "sport": "NBA",
+            "odds": -108,
+            "breakeven": 0.519,
+            "outcome": "W",
+            "units": 1.0,
+            "risk_units": 1.0,
+            "pl_units": 0.93,
+            "flat_pl_units": 0.93
+          },
           {
             "report_date": "2026-12-28",
             "pick": "New York Giants +7",
@@ -130,45 +142,33 @@
             "risk_units": 3.0,
             "pl_units": -3.0,
             "flat_pl_units": -1.0
-          },
-          {
-            "report_date": "2026-12-19",
-            "pick": "Seattle Seahawks -11.5",
-            "sport": "NFL",
-            "odds": -110,
-            "breakeven": 0.524,
-            "outcome": "L",
-            "units": 1.0,
-            "risk_units": 2.0,
-            "pl_units": -2.0,
-            "flat_pl_units": -1.0
           }
         ],
         "l10": {
           "n": 10,
-          "wins": 4,
-          "losses": 5,
+          "wins": 5,
+          "losses": 4,
           "pushes": 1,
           "priced": 9,
-          "units": -3.27,
-          "flat_units": -0.78,
-          "needs": 0.519,
-          "won_rate": 0.444,
+          "units": -0.34,
+          "flat_units": 1.15,
+          "needs": 0.518,
+          "won_rate": 0.556,
           "expected_wins": 4.67,
-          "vs_price": -0.67
+          "vs_price": 0.33
         },
         "banked": "Elite",
         "next_milestone": {
           "at": 5,
           "label": "Contender",
-          "to_go": 2
+          "to_go": 1
         },
         "missed_days": 21,
         "journal": {}
       },
-      "note": "3 straight, best is 7",
-      "milestone_text": "Elite banked \u00b7 5 to a new best",
-      "l10_text": "L10 4-5-1 \u00b7 -3.27u (flat -0.78u) \u00b7 needed 52% won 44% \u00b7 -0.7 wins vs price \u00b7 21 days missed",
+      "note": "4 straight, best is 7",
+      "milestone_text": "Elite banked \u00b7 4 to a new best",
+      "l10_text": "L10 5-4-1 \u00b7 -0.34u (flat +1.15u) \u00b7 needed 52% won 56% \u00b7 +0.3 wins vs price \u00b7 21 days missed",
       "pick": {
         "pick": "Los Angeles Lakers +2.5",
         "game": "Houston Rockets @ Los Angeles Lakers",
@@ -185,7 +185,7 @@
         "potential_profit_units": 0.9259,
         "potential_return_units": 1.9259,
         "start_utc": "2026-12-30T03:30:00+00:00",
-        "result": null
+        "result": "W"
       }
     },
     {
