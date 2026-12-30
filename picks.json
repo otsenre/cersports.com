@@ -14,8 +14,8 @@
     "tier": "",
     "edge": 0,
     "units": 0.75,
-    "result": null,
-    "profit_units": null,
+    "result": "L",
+    "profit_units": -0.75,
     "odds_origin": "free_pick_receipt",
     "hash_id": "b65cc379588a8bc3726e41e09d84ea1818492c60fc12b479acb5d856595c621f"
   },
