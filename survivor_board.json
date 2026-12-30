@@ -1,9 +1,9 @@
 {
-  "day": "2026-12-29",
-  "deadline_utc": "2026-12-30T01:00:00+00:00",
+  "day": "2026-12-30",
+  "deadline_utc": "2026-12-30T23:00:00+00:00",
   "deadline_reason": "120 minutes before the earliest Streak game",
-  "earliest_start_utc": "2026-12-30T03:00:00+00:00",
-  "submitted_count": 2,
+  "earliest_start_utc": "2026-12-31T01:00:00+00:00",
+  "submitted_count": 1,
   "entries": [
     {
       "name": "Reaper",
@@ -170,22 +170,22 @@
       "milestone_text": "Elite banked \u00b7 4 to a new best",
       "l10_text": "L10 5-4-1 \u00b7 -0.34u (flat +1.15u) \u00b7 needed 52% won 56% \u00b7 +0.3 wins vs price \u00b7 21 days missed",
       "pick": {
-        "pick": "Los Angeles Lakers +2.5",
-        "game": "Houston Rockets @ Los Angeles Lakers",
+        "pick": "Under 225.5",
+        "game": "Boston Celtics @ Chicago Bulls",
         "sport": "NBA",
-        "odds": -108,
-        "line": 2.5,
-        "detail_text": "1u \u00b7 needs 51.9%",
-        "breakeven": 0.5192,
+        "odds": -110,
+        "line": 225.5,
+        "detail_text": "1u \u00b7 needs 52.4%",
+        "breakeven": 0.5238,
         "line_pending": false,
         "units": 1,
         "base_units": 1.0,
         "ramp_units": 0.0,
         "risk_units": 1.0,
-        "potential_profit_units": 0.9259,
-        "potential_return_units": 1.9259,
-        "start_utc": "2026-12-30T03:30:00+00:00",
-        "result": "W"
+        "potential_profit_units": 0.9091,
+        "potential_return_units": 1.9091,
+        "start_utc": "2026-12-31T01:00:00+00:00",
+        "result": null
       }
     },
     {
@@ -352,24 +352,7 @@
       "note": "run ended \u2014 back to zero, and everyone starts there",
       "milestone_text": "Contender banked",
       "l10_text": "L10 5-3-2 \u00b7 +1.21u (flat +1.13u) \u00b7 needed 55% won 62% \u00b7 +0.6 wins vs price \u00b7 15 days missed",
-      "pick": {
-        "pick": "Brooklyn Nets +4.5 (1H)",
-        "game": "Brooklyn Nets @ Portland Trail Blazers",
-        "sport": "NBA",
-        "odds": -108,
-        "line": 4.5,
-        "detail_text": "1u \u00b7 needs 51.9%",
-        "breakeven": 0.5192,
-        "line_pending": false,
-        "units": 1,
-        "base_units": 1.0,
-        "ramp_units": 1.0,
-        "risk_units": 2.0,
-        "potential_profit_units": 1.8519,
-        "potential_return_units": 3.8519,
-        "start_utc": "2026-12-30T03:00:00+00:00",
-        "result": "L"
-      }
+      "pick": null
     }
   ]
 }
