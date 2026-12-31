@@ -1,9 +1,9 @@
 {
   "day": "2026-12-31",
-  "deadline_utc": "2027-01-01T00:00:00+00:00",
-  "deadline_reason": "120 minutes before the earliest Streak game",
-  "earliest_start_utc": "2027-01-01T02:00:00+00:00",
-  "submitted_count": 1,
+  "deadline_utc": "2026-12-31T18:11:34+00:00",
+  "deadline_reason": "earliest game is soon, so the window was floored at 30 minutes from the first pick",
+  "earliest_start_utc": "2026-12-31T19:00:00+00:00",
+  "submitted_count": 2,
   "entries": [
     {
       "name": "Reaper",
@@ -352,7 +352,24 @@
       "note": "run ended \u2014 back to zero, and everyone starts there",
       "milestone_text": "Contender banked",
       "l10_text": "L10 4-4-2 \u00b7 -2.09u (flat -1.17u) \u00b7 needed 56% won 50% \u00b7 -0.5 wins vs price \u00b7 15 days missed",
-      "pick": null
+      "pick": {
+        "pick": "Carolina Hurricanes -1.5",
+        "game": "Carolina Hurricanes @ Detroit Red Wings",
+        "sport": "NHL",
+        "odds": -112,
+        "line": -1.5,
+        "detail_text": "1u \u00b7 needs 52.8%",
+        "breakeven": 0.5283,
+        "line_pending": false,
+        "units": 1,
+        "base_units": 1.0,
+        "ramp_units": 2.0,
+        "risk_units": 3.0,
+        "potential_profit_units": 2.6786,
+        "potential_return_units": 5.6786,
+        "start_utc": "2026-12-31T19:00:00+00:00",
+        "result": null
+      }
     }
   ]
 }
