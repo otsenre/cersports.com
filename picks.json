@@ -1,5 +1,25 @@
 [
   {
+    "date": "2027-01-01",
+    "source_sport": "NBA",
+    "game": "LA Clippers @ Toronto Raptors",
+    "pick": "Toronto Raptors -9.5",
+    "pick_display": "Toronto Raptors -9.5",
+    "bet_type": "ATS",
+    "line": -9.5,
+    "price": -108.0,
+    "handicap": null,
+    "ccr": 5.5,
+    "ccr_avg": 5.5,
+    "tier": "",
+    "edge": 0,
+    "units": 0.75,
+    "result": null,
+    "profit_units": null,
+    "odds_origin": "free_pick_receipt",
+    "hash_id": "901958647673b16442256e0455e0941b5e3842ca834ee09334695ff08119fa96"
+  },
+  {
     "date": "2026-12-31",
     "source_sport": "NHL",
     "game": "Colorado Avalanche @ Utah Mammoth",
