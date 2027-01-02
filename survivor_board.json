@@ -9,16 +9,16 @@
       "name": "Shark",
       "source": "human:shark",
       "record": {
-        "wins": 81,
+        "wins": 82,
         "losses": 69,
         "pushes": 3,
         "current": 1,
         "longest": 5,
         "alive": true,
-        "pl_units": -26.23,
-        "pl_priced": 148,
-        "pl_settled": 153,
-        "pl_flat_units": -13.21,
+        "pl_units": -25.73,
+        "pl_priced": 149,
+        "pl_settled": 154,
+        "pl_flat_units": -13.08,
         "next_wager_from_base": null,
         "ramp_units": 0.0,
         "loss_run": 0,
@@ -163,12 +163,12 @@
           "label": "Survived",
           "to_go": 2
         },
-        "missed_days": 15,
+        "missed_days": 14,
         "journal": {}
       },
       "note": "1 up, building again",
       "milestone_text": "Contender banked \u00b7 5 to a new best",
-      "l10_text": "L10 5-3-2 \u00b7 +1.59u (flat +0.72u) \u00b7 needed 56% won 62% \u00b7 +0.5 wins vs price \u00b7 15 days missed",
+      "l10_text": "L10 5-3-2 \u00b7 +1.59u (flat +0.72u) \u00b7 needed 56% won 62% \u00b7 +0.5 wins vs price \u00b7 14 days missed",
       "pick": null
     },
     {
